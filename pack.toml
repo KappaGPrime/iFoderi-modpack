@@ -1,12 +1,12 @@
 name = "iFoderi Second Dawn [2.0]"
 author = "KappaG_Prime"
-version = "1.61.6"
+version = "1.61.7"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "d18f03b75cac2779c735ab8e32644845fd849d5f5069e727d05e501b7bd59e9a"
+hash = "8e8628158ff8714be0f015e77e5ba8629311f4c8a464320317511c7e459298e5"
 
 [versions]
 minecraft = "1.20.1"
