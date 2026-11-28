@@ -589,6 +589,11 @@ hash = "aa62a45183101b53c5688a0e7ab6aa4520363804c96d7cae7dc50eaa6f295142"
 metafile = true
 
 [[files]]
+file = "mods/toms-storage.pw.toml"
+hash = "d8f9d633e556b077212665bb161900551549c87a3144cccb3c6f98b72b4f4f46"
+metafile = true
+
+[[files]]
 file = "mods/trashslot.pw.toml"
 hash = "6d8d9fbfb670cc4a31323a4f26318728b8f542896456cbb8a8565fca7a6b3957"
 metafile = true
