@@ -15,6 +15,9 @@ on:
       nome:
         description: "Nome del file, es. iFoderi-RPG-1.61.6-combo.203.jar"
         required: false
+      entita:
+        description: "Elenca i mostri (nomi inglesi) delle mod il cui jar contiene questa parola"
+        required: false
       cerca:
         description: "Percorso da cercare dentro i jar delle mod (es. assets/minecraft/textures/gui/widgets.png)"
         required: false
@@ -59,6 +62,7 @@ jobs:
       - name: Prova le due versioni come un giocatore
         env:
           CERCA: ${{ inputs.cerca }}
+          ENTITA: ${{ inputs.entita }}
         run: |
           curl -sSfL -o /tmp/boot.jar https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar
           python3 -m http.server 8765 > /dev/null 2>&1 &
@@ -73,5 +77,6 @@ jobs:
             test -f options.txt && test -f servers.dat
             [ "$N" -ge 140 ] || { echo "In $v mancano delle mod!"; exit 1; }
             if [ -n "$CERCA" ]; then for j in mods/*.jar; do unzip -l "$j" | grep -F "$CERCA" > /dev/null && echo "TROVATO in $v: $j"; done; fi
+            if [ -n "$ENTITA" ] && [ "$v" = leggera ]; then for j in mods/*.jar; do case "$j" in *$ENTITA*) unzip -Z1 "$j" | grep -E 'assets/[^/]+/lang/en_us\.json$' | while read f; do unzip -p "$j" "$f" | grep -oE '"entity\.[a-z0-9_]+\.[a-z0-9_]+"[^,]*' | sed "s|^|ENTITA $(basename $j): |"; done;; esac; done; fi
             cd "$GITHUB_WORKSPACE"
           done
