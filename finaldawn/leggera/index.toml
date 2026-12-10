@@ -1,11 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/DistantHorizons.toml"
-hash = "0b950949dc2166c97a5969a0e16e3b9520c42e01a13f0051ad086e5f4b565b7b"
-preserve = true
-
-[[files]]
 file = "config/inventoryprofilesnext/integrationHints/ifoderi.json"
 hash = "54511506d2778cd2ef7b42f1d00d23165dcff47928aa35646b729458c5df79a0"
 
@@ -163,18 +158,8 @@ hash = "97f2d9e3ba19499a5df1c491d19e9c833ba55f8a387f0ded9928810d4ffd9a80"
 metafile = true
 
 [[files]]
-file = "mods/dhturbo-forge-1-20-1-1-6-1.pw.toml"
-hash = "246c9daa00f65958262858eee0df69c1205188be25686e1c76f1287d443b41f0"
-metafile = true
-
-[[files]]
 file = "mods/diegesis-forge-1-20-1-1-0-0-beta-10.pw.toml"
 hash = "8c7be91a9f66b413f0fcd547d2b2a06e4b2b2007478fb034b6f16206ec731607"
-metafile = true
-
-[[files]]
-file = "mods/distanthorizons-3-3-3-1-20-1-fabric-forge.pw.toml"
-hash = "a9818af7ab3533626e4f9cb78cba645aad1a379bd63625177afd2b5cee7f5666"
 metafile = true
 
 [[files]]

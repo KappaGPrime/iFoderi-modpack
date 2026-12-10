@@ -270,31 +270,9 @@
   },
   {
    "cartella": "mods",
-   "file": "dhturbo-forge-1.20.1-1.6.1.jar",
-   "url": "https://cdn.modrinth.com/data/hPK04GEA/versions/82OFUCOC/dhturbo-forge-1.20.1-1.6.1.jar",
-   "sha512": "6cbfe7142e737db162d65066e103eebe0c3b54726c78ae5de2d76e6f8c475ed05dc973253cf009dd54316da64ddf94b59e1bcd1ae129787acd0274f141695668",
-   "side": "both",
-   "varianti": [
-    "leggera",
-    "potente"
-   ]
-  },
-  {
-   "cartella": "mods",
    "file": "diegesis-forge-1.20.1-1.0.0-beta.10.jar",
    "url": "https://raw.githubusercontent.com/KappaGPrime/iFoderi-modpack/main/librerie/diegesis-forge-1.20.1-1.0.0-beta.10.jar",
    "sha512": "eb1106de78f67e95e3249e7ca6b862751047d5194b25a4d5d5c533f01a15d5b4580190176f67d665438e0545cda02b85af27ba8ee4ece8401249f66972e169f2",
-   "side": "both",
-   "varianti": [
-    "leggera",
-    "potente"
-   ]
-  },
-  {
-   "cartella": "mods",
-   "file": "DistantHorizons-3.3.3-1.20.1-fabric-forge.jar",
-   "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/6UnEfsRQ/DistantHorizons-3.3.3-1.20.1-fabric-forge.jar",
-   "sha512": "2ac0a2fd34fe17bb3a3764bb53838f00595998a7e0b4bd70c5068aa9244626c6b0e622af548f97a1614dbb0b7c3df29b6d313edfc890d572dc361591c2a176c0",
    "side": "both",
    "varianti": [
     "leggera",
