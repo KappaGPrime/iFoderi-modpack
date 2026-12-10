@@ -26,7 +26,7 @@ h1 small{display:block;font:600 13px 'Inter',sans-serif;letter-spacing:.22em;tex
 .peso{text-align:center;color:var(--muted);font-size:13px;margin-top:8px}
 h3{font:400 26px 'MC',monospace;color:var(--gold2);margin:46px 0 14px;display:flex;align-items:center;gap:12px}
 h3::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--line),transparent)}
-ol.passi{list-style:none;counter-reset:p;padding:0;margin:0;display:grid;gap:10px}
+ol.passi[hidden]{display:none}ol.passi{list-style:none;counter-reset:p;padding:0;margin:0;display:grid;gap:10px}
 ol.passi li{counter-increment:p;position:relative;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px 14px 62px}
 ol.passi li::before{content:counter(p);position:absolute;left:14px;top:12px;width:34px;height:34px;border-radius:9px;background:var(--panel2);border:1px solid var(--gold);color:var(--gold);font:400 20px/34px 'MC',monospace;text-align:center}
 ol.passi b{color:var(--gold2)}
@@ -35,6 +35,10 @@ ol.passi b{color:var(--gold2)}
 .ip button:hover{border-color:var(--gold)}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:10px 0}
 .card b{color:var(--gold2)}
+.schede{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 14px}
+.sch{font:400 19px 'MC',monospace;color:var(--muted);background:var(--panel);border:2px solid var(--line);border-radius:12px;padding:12px;cursor:pointer;text-align:center}
+.sch small{display:block;font:600 12px 'Inter',sans-serif;letter-spacing:.14em;text-transform:uppercase;margin-top:4px}
+.sch.on{color:var(--gold2);border-color:var(--gold);background:var(--panel2)}
 .wiki{display:flex;justify-content:center;margin-top:40px}
 .wiki a{display:flex;gap:12px;align-items:center;text-decoration:none;color:var(--text);border:2px solid var(--line);border-radius:14px;padding:12px 22px;background:var(--panel)}
 .wiki a:hover{border-color:var(--gold)}.wiki img{width:40px;height:40px}.wiki b{font:400 20px 'MC',monospace;color:var(--gold)}
@@ -55,7 +59,7 @@ ol.passi b{color:var(--gold2)}
    <li>Usa 6 GB di memoria</li>
   </ul>
   <a class="scarica" href="iFoderi-Final-Dawn-Leggera.zip" download>⬇ Scarica Leggera</a>
-  <div class="peso">File piccolo: le mod le scarica Prism al primo avvio</div>
+  <div class="peso">File piccolo: le mod si scaricano da sole al primo avvio</div>
  </div>
  <div class="box p">
   <span class="tipo">Per PC forti</span>
@@ -68,19 +72,33 @@ ol.passi b{color:var(--gold2)}
    <li>Usa 8 GB di memoria</li>
   </ul>
   <a class="scarica" href="iFoderi-Final-Dawn-Potente.zip" download>⬇ Scarica Potente</a>
-  <div class="peso">File piccolo: le mod le scarica Prism al primo avvio</div>
+  <div class="peso">File piccolo: le mod si scaricano da sole al primo avvio</div>
  </div>
 </div>
 
 <h3>Come si installa</h3>
-<ol class="passi">
+<div class="schede"><button class="sch on" data-s="prism">Ho Minecraft originale<small>Prism Launcher</small></button><button class="sch" data-s="pine">Non ho Minecraft originale<small>PineconeMC</small></button></div>
+
+<ol class="passi" id="prism">
  <li><b>Installa Prism Launcher.</b> Scaricalo da <a href="https://prismlauncher.org/download" target="_blank" rel="noopener">prismlauncher.org/download</a> (su Windows scegli "Installer") e installalo. Se ce l'hai già, salta questo passo.</li>
- <li><b>Aggiungi il tuo account.</b> In Prism, in alto a destra: <b>Account → Gestisci account → Aggiungi Microsoft</b> e accedi. Se non hai un account Minecraft originale, chiedi allo staff come entrare.</li>
- <li><b>Scarica la tua versione</b> con uno dei due tasti qui sopra. Non aprire il file, basta salvarlo.</li>
- <li><b>Importala in Prism.</b> Clicca <b>Aggiungi istanza</b> (in alto a sinistra), a sinistra scegli <b>Importa</b>, premi <b>Sfoglia</b>, scegli il file appena scaricato e premi <b>OK</b>. Puoi anche trascinare il file direttamente dentro la finestra di Prism.</li>
- <li><b>Avvia.</b> Fai doppio clic sull'istanza. La prima volta si apre una finestrella che scarica tutte le mod: ci vuole qualche minuto, lasciala finire. Poi parte Minecraft.</li>
- <li><b>Entra nel server.</b> È già nella lista dei server multigiocatore. Se ti serve l'indirizzo: <span class="ip"><span id="ip">mc.coca.guru</span><button onclick="navigator.clipboard.writeText('mc.coca.guru');this.textContent='Copiato!'">Copia</button></span></li>
+ <li><b>Aggiungi il tuo account.</b> In Prism, in alto a destra: <b>Account → Gestisci account → Aggiungi Microsoft</b> e accedi col tuo account di Minecraft.</li>
+ <li><b>Scarica la tua versione</b> con uno dei due tasti qui sopra (Leggera o Potente). È un file piccolo: non aprirlo, basta salvarlo.</li>
+ <li><b>Importala.</b> In Prism clicca <b>Aggiungi istanza</b> (in alto a sinistra), a sinistra scegli <b>Importa</b>, premi <b>Sfoglia</b>, scegli il file appena scaricato e premi <b>OK</b>. Puoi anche trascinare il file dentro la finestra di Prism.</li>
+ <li><b>Avvia.</b> Fai doppio clic sull'istanza. La prima volta si apre una finestrella che scarica da sola tutte le mod: ci vuole qualche minuto, lasciala finire.</li>
+ <li><b>Sei dentro.</b> Quando Minecraft è pronto <b>entra da solo nel server</b>, non devi scrivere nessun indirizzo.</li>
 </ol>
+
+<ol class="passi" id="pine" hidden>
+ <li><b>Fatti mettere in whitelist.</b> Scrivi allo staff il nome che userai in gioco: deve essere uguale, lettere maiuscole comprese.</li>
+ <li><b>Installa PineconeMC.</b> Apri <a href="https://github.com/ElyPrismLauncher/Launcher/releases/latest" target="_blank" rel="noopener">la pagina dell'ultima versione</a>, in fondo apri <b>Assets</b> e scarica il file che finisce con <b>Windows-MSVC-Setup</b> e <b>.exe</b>, poi installalo. È uguale a Prism, ma permette di giocare senza Minecraft originale.</li>
+ <li><b>Crea il tuo account offline.</b> In PineconeMC, in alto a destra: <b>Account → Gestisci account → Aggiungi offline</b> e scrivi il tuo nome di gioco (lo stesso che hai dato allo staff).</li>
+ <li><b>Scarica la tua versione</b> con uno dei due tasti qui sopra (Leggera o Potente). È un file piccolo: non aprirlo, basta salvarlo.</li>
+ <li><b>Importala.</b> Clicca <b>Aggiungi istanza</b> (in alto a sinistra), a sinistra scegli <b>Importa</b>, premi <b>Sfoglia</b>, scegli il file appena scaricato e premi <b>OK</b>. Puoi anche trascinare il file dentro la finestra.</li>
+ <li><b>Avvia.</b> Fai doppio clic sull'istanza. La prima volta si apre una finestrella che scarica da sola tutte le mod: ci vuole qualche minuto, lasciala finire.</li>
+ <li><b>Entra e registrati.</b> Il gioco entra da solo nel server. La prima volta la chat ti chiede di registrarti con una password: scrivila come ti dice e <b>non dimenticarla</b>, le volte dopo ti chiederà di fare il login con la stessa password.</li>
+</ol>
+
+<div class="card">Ti serve l'indirizzo del server (per esempio per un altro launcher)? <span class="ip"><span id="ip">mc.coca.guru</span><button onclick="navigator.clipboard.writeText('mc.coca.guru');this.textContent='Copiato!'">Copia</button></span></div>
 
 <h3>Gli aggiornamenti</h3>
 <div class="card">Non devi fare niente: <b>a ogni avvio</b> la finestrella controlla se c'è una versione nuova e scarica solo quello che è cambiato (pochi secondi). Le tue impostazioni (tasti, grafica, mappa) non vengono mai toccate.</div>
@@ -92,4 +110,8 @@ ol.passi b{color:var(--gold2)}
 <div class="card"><b>Vuoi tenere le mappe e i waypoint della vecchia istanza:</b> nella vecchia istanza fai tasto destro → <b>Cartella</b>, apri <b>minecraft</b> e copia la cartella <b>xaero</b>; poi fai lo stesso nella nuova istanza e incollala lì.</div>
 
 <div class="wiki"><a href="wiki.html"><img src="img/logo.png" alt=""><span><b>Wiki di iFoderi RPG</b><br><span style="color:var(--muted);font-size:14px">Classi, armi, dungeon, missioni e tutto il resto</span></span></a></div>
-</main></body></html>
+</main>
+<script>
+document.querySelectorAll('.sch').forEach(b=>b.onclick=()=>{document.querySelectorAll('.sch').forEach(x=>x.classList.toggle('on',x===b));
+document.getElementById('prism').hidden=b.dataset.s!=='prism';document.getElementById('pine').hidden=b.dataset.s!=='pine';});
+</script></body></html>
