@@ -3,6 +3,7 @@ name: Istanza Prism e prova del pacchetto
 on:
   push:
     branches: [main]
+    paths-ignore: ['finaldawn/**', 'tools/finaldawn.py', '.github/workflows/finaldawn.yml']
   workflow_dispatch:
 
 permissions:

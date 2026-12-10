@@ -1,0 +1,8 @@
+name = "the_deep_void-1.99.5-forge-1.20.1"
+filename = "the_deep_void-1.99.5-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gFlYdPkO/versions/pJORoRzo/the_deep_void-1.99.5-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "f6bbcab7d4f98559c5403ee805879d4a2e59f68febb3077ebea768f7ba9679932443a3df89b47c812e34f73f67a3511a6a6089d19e0a45880e1c64ad4cd190de"

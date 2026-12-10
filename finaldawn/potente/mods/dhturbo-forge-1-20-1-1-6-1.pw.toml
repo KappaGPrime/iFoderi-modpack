@@ -1,0 +1,8 @@
+name = "dhturbo-forge-1.20.1-1.6.1"
+filename = "dhturbo-forge-1.20.1-1.6.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hPK04GEA/versions/82OFUCOC/dhturbo-forge-1.20.1-1.6.1.jar"
+hash-format = "sha512"
+hash = "6cbfe7142e737db162d65066e103eebe0c3b54726c78ae5de2d76e6f8c475ed05dc973253cf009dd54316da64ddf94b59e1bcd1ae129787acd0274f141695668"

@@ -1,0 +1,8 @@
+name = "Enhanced-Celestials-2-Default-Lunar-Events-Forge-1.20.1-1.0.0.7"
+filename = "Enhanced-Celestials-2-Default-Lunar-Events-Forge-1.20.1-1.0.0.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/19P0GlZk/versions/NiEFEDOe/Enhanced-Celestials-2-Default-Lunar-Events-Forge-1.20.1-1.0.0.7.jar"
+hash-format = "sha512"
+hash = "fc3994793b9edeaf9552dc76d2bb28c2113c7677cd051ab83228de27b4f8dd753461cf185cbedf9bfc91b363e3ae4e2f08e05b07c9b0693fcd7c5a0ee5fe9053"

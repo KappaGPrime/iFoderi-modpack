@@ -1,0 +1,1622 @@
+{
+ "nome": "iFoderi Final Dawn",
+ "minecraft": "1.20.1",
+ "forge": "47.4.29",
+ "versione": "0",
+ "file": [
+  {
+   "cartella": "mods",
+   "file": "[1.20.1] SecurityCraft v1.10.2.1.jar",
+   "url": "https://cdn.modrinth.com/data/v8jzRtAt/versions/PhNy7dJx/%5B1.20.1%5D%20SecurityCraft%20v1.10.2.1.jar",
+   "sha512": "587aa59ec4cdada8537d91c6353526f189aff9ece4df2d29cd5b1f0942c099713b319c0890016f2b75218aab243ec5a45f411f97c5df0f5b383b521883096208",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "alexsmobs-1.22.9.jar",
+   "url": "https://cdn.modrinth.com/data/2cMuAZAp/versions/XoIASRVU/alexsmobs-1.22.9.jar",
+   "sha512": "b50280057926d750f9ffbf6a8df36deb37529356895f6bf59f25d272ecf69afccec65ec1a5c3a8bfad24f9475c15b93c5ec4666447b1fce26a90c41445bbfb04",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "amendments-1.20-2.2.6.jar",
+   "url": "https://cdn.modrinth.com/data/6iTJugQR/versions/nJORWvdh/amendments-1.20-2.2.6.jar",
+   "sha512": "7d35e27c65d721011cf9d1b42e37630e4bb8eddf87da4d4344ecb1cc86596ae8f7fb8c942a327c7af0f2c4d1d8a6f77ea55a93d8731295cef837e55a8bdb8503",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "appleskin-forge-mc1.20.1-2.5.1.jar",
+   "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/XdXDExVF/appleskin-forge-mc1.20.1-2.5.1.jar",
+   "sha512": "3176f928fb6c60d27f5edb610ca4ab0236175404eebf32797a1ec6cdd794bb294a260231579578536d03571377e43c6181adc75d8dd2c0733f17fce4f7e636b9",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "aquamirae-forge-1.20.1-7.1.14.jar",
+   "url": "https://cdn.modrinth.com/data/k23mNPhZ/versions/rRfT3ynS/aquamirae-forge-1.20.1-7.1.14.jar",
+   "sha512": "b39a086c3c8432cf1d21f8fd4aa707c031d897189fd5fc42eafb0fd2b5065c699732c5ebfe7bc9201ba0555cf90f66cf58a09ba5db05a5a80a9588630b3757d3",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "architectury-9.2.14-forge.jar",
+   "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar",
+   "sha512": "cf67f2050cafa00f0bee42e6d7bef77fdb808ac4f71742f7b4d6d5c1e6ffb49561a5a252f332d2b78a9767bdb5faa284611790dba303fbdc736ae36d794f61c7",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "BadOptimizations-2.4.1-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/DIugITgU/BadOptimizations-2.4.1-1.20.1.jar",
+   "sha512": "5e02d9c5a5bc3dccfccbfac4809cda4eb755c015060063b696e92568e0be3d8354a01f6ac5dae99bd27111b7e20bb680512287119459ad069dcf3e7d17cace0f",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "balm-forge-1.20.1-7.3.44.jar",
+   "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/dDN38ae7/balm-forge-1.20.1-7.3.44.jar",
+   "sha512": "bdabc656c7f60d6476a7d8c3d1f7a3d174854c9c4a466a9ff9b220737b717bc8069229471f7cf7eac574ba15e1263b76da8fef2ed1a5273d53e1c9cbf041ad9b",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "bookofdragons-1.4.2-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/fJee0CPJ/versions/uJpUGHKB/bookofdragons-1.4.2-1.20.1.jar",
+   "sha512": "47e1e70a084b21a2b25da1ae951b1edd5a4c7a977b97d42515f4373fd5b91bd65d72a9fdf77695c9e9cde4542ff909865328999f567a6b3c6ff5881bdd955301",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "Bookshelf-Forge-1.20.1-20.2.15.jar",
+   "url": "https://cdn.modrinth.com/data/uy4Cnpcm/versions/7eS5OIHj/Bookshelf-Forge-1.20.1-20.2.15.jar",
+   "sha512": "b5e3d6031ea91aca65b059c84d813d248347a870fac4811cd1e9d649f2a37c857bbd32f2f071b69589c7b3940bf5bb4bdc0b82f62818bb03255be14d23cef170",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "bunnyhop-1.0.0.jar",
+   "url": "https://raw.githubusercontent.com/KappaGPrime/iFoderi-modpack/main/librerie/bunnyhop-1.0.0.jar",
+   "sha512": "c826786bd1a2f9b78cf53516c3abee6df643ddc6e2d1ba2cdfc381b12b816551ac9dbcaf800935545f45336350b36ad61327d269f9ade77021ad6a396311c4e1",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "chat_heads-0.15.7-forge-1.20.jar",
+   "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/UJALMfLK/chat_heads-0.15.7-forge-1.20.jar",
+   "sha512": "e5e063b25986c67d1c9493d767803efc31cb94f02adb70ff95942b49d740f30802099ab8a1998727903b2f34ff4f18e311d1b7af36d27b92c94d465dd8314c10",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "citadel-2.6.3-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/jJfV67b1/versions/lTAAe4sZ/citadel-2.6.3-1.20.1.jar",
+   "sha512": "42e3fa0ddefb1ebdbba4242d81caede834cd0bbd96e4e90b12b2157a5b07c68b625f64046de1f9e1ad4d6056d3536e17207be5f4b24960582052d713b13f22c0",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "cloth-config-11.1.136-forge.jar",
+   "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/t8TXrZvZ/cloth-config-11.1.136-forge.jar",
+   "sha512": "137c4af99c53d77317cbfb1cc8c49fc2761708b49d1992f51fd846960df41dde3a83519c987e081508d4ed90c603566f3d5a6cb620ad9d85b8f4de59aa9115ef",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "Clumps-forge-1.20.1-12.0.0.4.jar",
+   "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/nAHGB5ls/Clumps-forge-1.20.1-12.0.0.4.jar",
+   "sha512": "ffd8ff2438e9f9d260d3926ccdd0cccc4772c6f99f29715690aed4f6e97a76035f3aeaa78168e2a458bc4cccf521e97ebdb6e0b61c819facb04af9ebb3638383",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "cluttered-[Forge]-3.0.3-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/UnAEo77V/versions/ROs8Cnzz/cluttered-%5BForge%5D-3.0.3-1.20.1.jar",
+   "sha512": "c150e4bd8564ed06655bb3d7b49157c925626f6ac05774b24e50b70dd748914947c6e33428415659272aebb05f8e30f329d0ae22b4f53d8209893cdbe6ba6163",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "Controlling-forge-1.20.1-12.0.2.jar",
+   "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/LH6Bi6Am/Controlling-forge-1.20.1-12.0.2.jar",
+   "sha512": "3945bf3f6d843957f13584dfc70bede253d1e48f0dcb96f647fbcc6fcd3d1748a0dd9c6ca5c882e07a41f98eb84057934f51e43ab6023ed0a19695de2e6fe9f5",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "Corgilib-Forge-1.20.1-4.0.3.6.jar",
+   "url": "https://cdn.modrinth.com/data/ziOp6EO8/versions/OtJzHtsl/Corgilib-Forge-1.20.1-4.0.3.6.jar",
+   "sha512": "877085c2cab93fe23b09b3e52063fee0c2cfa83dfcd40c62c3c130b8a721e68b1b46bd7cda0b15b86e5d00aae7f0132c8438c9a3287846db2b2a1c489d20cf0b",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "cosmeticarmorreworked-1.20.1-v1a.jar",
+   "url": "https://raw.githubusercontent.com/KappaGPrime/iFoderi-modpack/main/librerie/cosmeticarmorreworked-1.20.1-v1a.jar",
+   "sha512": "85bd5946cbbed8fa4cf2d98b3001ea578a2c312a5844553b01c78365de50f31961cb1f21be187fccec36bdb4947cea3b0b131836df0ee0cbdb0a5ac30d4155f6",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "CreativeCore_FORGE_v2.12.40_mc1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/ChKayKur/CreativeCore_FORGE_v2.12.40_mc1.20.1.jar",
+   "sha512": "c883749ebe3825694c9d7aad6f406ca6c30de70ca7621cbafb7ebbfaa54766db065b5abd66f42827abca19b25983b2884c425934f6d04d629dc9fa731fe9aa0c",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "crittersandcompanions-forge-1.20.1-2.7.1.jar",
+   "url": "https://cdn.modrinth.com/data/Yd4wb5wZ/versions/HurxN6RE/crittersandcompanions-forge-1.20.1-2.7.1.jar",
+   "sha512": "ebff1a00c6d69cdc90b725452c805df0a20724306d781ed2fd6e4bf5b69906823f15a907e46c5116bccf0adfe752c1e1b8a5e1af599b87608166831374844fb3",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "curios-forge-5.14.1+1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/IPQlZkz1/curios-forge-5.14.1%2B1.20.1.jar",
+   "sha512": "1373f95fd111c977db2f6adcef8e4eb486a2d926a3e17374692dee4ac3d65857de6446c16922b531aa5ace2c23c666a7fcc28c720b2917c1e04808d15648ba87",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "Data_Anchor-forge-1.20.1-1.0.0.24.jar",
+   "url": "https://cdn.modrinth.com/data/z2XEADmE/versions/UPPnQC1K/Data_Anchor-forge-1.20.1-1.0.0.24.jar",
+   "sha512": "cc3fbca7812047ff45508ed875ff437e73c871ceae534234122e31d0052ddef87fb5efa02289e35c8ad31a4e2f31621e51281c5d1be3d923b3aefd9922ddfe17",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "dawnoftimebuilder-forge-1.20.1-1.5.54.jar",
+   "url": "https://cdn.modrinth.com/data/RgWXq0La/versions/ULcoAnDs/dawnoftimebuilder-forge-1.20.1-1.5.54.jar",
+   "sha512": "3675a7868710c1bfc0c2c796e9b81463e7ab89720feea63cc1961a6934a47fd5cb9385235cdcd7722f12e88d11fd5834dea8e4257d75b05477c5c47caab5a221",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "dhturbo-forge-1.20.1-1.6.1.jar",
+   "url": "https://cdn.modrinth.com/data/hPK04GEA/versions/82OFUCOC/dhturbo-forge-1.20.1-1.6.1.jar",
+   "sha512": "6cbfe7142e737db162d65066e103eebe0c3b54726c78ae5de2d76e6f8c475ed05dc973253cf009dd54316da64ddf94b59e1bcd1ae129787acd0274f141695668",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "diegesis-forge-1.20.1-1.0.0-beta.10.jar",
+   "url": "https://raw.githubusercontent.com/KappaGPrime/iFoderi-modpack/main/librerie/diegesis-forge-1.20.1-1.0.0-beta.10.jar",
+   "sha512": "eb1106de78f67e95e3249e7ca6b862751047d5194b25a4d5d5c533f01a15d5b4580190176f67d665438e0545cda02b85af27ba8ee4ece8401249f66972e169f2",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "DistantHorizons-3.3.3-1.20.1-fabric-forge.jar",
+   "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/6UnEfsRQ/DistantHorizons-3.3.3-1.20.1-fabric-forge.jar",
+   "sha512": "2ac0a2fd34fe17bb3a3764bb53838f00595998a7e0b4bd70c5068aa9244626c6b0e622af548f97a1614dbb0b7c3df29b6d313edfc890d572dc361591c2a176c0",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "Dungeon Now Loading-forge-1.20.1-2.2.jar",
+   "url": "https://cdn.modrinth.com/data/vZoqTqwv/versions/ejP7ljqP/Dungeon%20Now%20Loading-forge-1.20.1-2.2.jar",
+   "sha512": "ea46ccef1705594a1b0a401803891e0ca8a498f48d24e4e774f7a9fee08c425face5f34ddb54096a919c24e9c12c4601e642f91a07bae1461bf5cd9f47815a5f",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "DungeonsArise-1.20.x-2.1.58-release.jar",
+   "url": "https://cdn.modrinth.com/data/8DfbfASn/versions/6hQpx5Tc/DungeonsArise-1.20.x-2.1.58-release.jar",
+   "sha512": "021bc9558af43492c45c05874fa9f2e87f1e90298b70681f8d3b845716d29b4a5eae57d06c3c4308fd7d7cd45194dea513e78c891d1f546a8f5474acc204153d",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "DungeonsAriseSevenSeas-1.19.2-1.0.2-forge.jar",
+   "url": "https://cdn.modrinth.com/data/ZsrrjDbP/versions/AxIOkvEv/DungeonsAriseSevenSeas-1.19.2-1.0.2-forge.jar",
+   "sha512": "1f5627497aee881c3de6cb70fd2a881b929ff62923ddd9ab606622afad459466cd80ad4905e70dc1259c52cf3972a37fca864a0a4447064f69016ecf629de0f7",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "easy_npc-forge-1.20.1-7.14.0.jar",
+   "url": "https://cdn.modrinth.com/data/Epm6R3P2/versions/p2r0ePch/easy_npc-forge-1.20.1-7.14.0.jar",
+   "sha512": "96b77361a66a53948edd5d83bfcb4ef9cdd635694bb0b02eff7b6ea0bd1a65db2a3113a83e62bd2bde239a372cd7e1dcbc537799b88223ff9772cf7fae9fd831",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "easy_npc_bundle-forge-1.20.1-7.14.0.jar",
+   "url": "https://cdn.modrinth.com/data/CgGEe1h3/versions/ZHSeFF0O/easy_npc_bundle-forge-1.20.1-7.14.0.jar",
+   "sha512": "82708a9d88cb6752c308ca31845f7f56770d9e353dfc5c270988b9c5dcba43968a0bd17194a00f9b242ea769030a4518d1229f9eb6fc353ae309c13c2a2ae641",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "easy_npc_config_ui-forge-1.20.1-7.14.0.jar",
+   "url": "https://cdn.modrinth.com/data/uTGjf7vA/versions/nwo0Gu1A/easy_npc_config_ui-forge-1.20.1-7.14.0.jar",
+   "sha512": "8020b4aa05fc354ca4350d271fcc6704c5bd65e19cd2c9afb29939efba4ea1a4f3af300b7518e67e5400c914db387b24bedcbce93267680f684071c7f4a74771",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "EasyAnvils-v8.0.2-1.20.1-Forge.jar",
+   "url": "https://cdn.modrinth.com/data/OZBR5JT5/versions/4pRdDqEb/EasyAnvils-v8.0.2-1.20.1-Forge.jar",
+   "sha512": "2b4715538b2e78bd86fbd05ebd07b7da2c7fa00d6e9653f6fcfad7f1fc59edb495f54164a8e2a48ed97b1722388b11729221775d798c8de9e92fb73e07f01e14",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "EasyMagic-v8.0.1-1.20.1-Forge.jar",
+   "url": "https://cdn.modrinth.com/data/9hx3AbJM/versions/W2xPEG9I/EasyMagic-v8.0.1-1.20.1-Forge.jar",
+   "sha512": "ac4bc9cbca15e4b07361a84d90357e53edb0d9e336f16138b0644545061299c51c9b4af1554fac0e5f891021035b0bcd9e4b57c39ee9188324b6bca9d63cd90f",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "embeddium-0.3.31+mc1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar",
+   "sha512": "ffbf2da4685260a4d5c14c621708bd20722563f084f042d3dfb0a7b87f048e39299648c854a93939129da0d23a15a91ec628560d601e76074b08e275f6e132e9",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
+   "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/2f5mEUPY/emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
+   "sha512": "46ac9c5260232edd24f16d1724fe1acd0690f448927ba888add9d3a7a3a24fc6bec91ff171686ef7feb49f8ded40f9c7a53b25559ea8e9c60133dfdafde89e89",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar",
+   "url": "https://cdn.modrinth.com/data/UVtY3ZAC/versions/OPgBRfTQ/EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar",
+   "sha512": "5581f7d706809f079bb1847637c8ce8f9abbf0102c647960b54908e0080387702fdaedb31c87ec1e30f729051e3f7194d6ca33e3016a033bc794981b492def5e",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "Enhanced-Celestials-2-Core-Forge-1.20.1-1.0.3.4.jar",
+   "url": "https://cdn.modrinth.com/data/ugCWUHV9/versions/bDHlWeLd/Enhanced-Celestials-2-Core-Forge-1.20.1-1.0.3.4.jar",
+   "sha512": "d7f6ad058acbfd68dfa359f361866a77322b7178fc4b8f1f5bae9e96936e48cc380c720d1a08e22ee73773226c9508fa23460a094c88e0c20c59c2a0b70cf4ac",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "Enhanced-Celestials-2-Default-Lunar-Events-Forge-1.20.1-1.0.0.7.jar",
+   "url": "https://cdn.modrinth.com/data/19P0GlZk/versions/NiEFEDOe/Enhanced-Celestials-2-Default-Lunar-Events-Forge-1.20.1-1.0.0.7.jar",
+   "sha512": "fc3994793b9edeaf9552dc76d2bb28c2113c7677cd051ab83228de27b4f8dd753461cf185cbedf9bfc91b363e3ae4e2f08e05b07c9b0693fcd7c5a0ee5fe9053",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "entityculling-forge-1.11.3-mc1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/HUUJcFnt/entityculling-forge-1.11.3-mc1.20.1.jar",
+   "sha512": "be5be53897ae7403a202e4b0b094701bcc4ecdb94afcf2ea144cd07d9a4553a1fc6a88917732a72c477d01c33583162cffb9c4a19d259089deb018878eec1da8",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "epic-fight-20.15.2-mc1.20.1-forge.jar",
+   "url": "https://cdn.modrinth.com/data/vu3NZ5Ma/versions/HzEXjhNn/epic-fight-20.15.2-mc1.20.1-forge.jar",
+   "sha512": "1dfdf1e61a6fa9f2d8f80ed256360f1eb4684d14ac0b82189b3292d9c6d141e0ad578579f5850152a43cb93a6262419d43bf84daf31e9aeff8190e75ffa0c36f",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "fantasyfurniture-1.20.1-9.0.0.jar",
+   "url": "https://cdn.modrinth.com/data/A0nfCqYw/versions/o3iXCBa8/fantasyfurniture-1.20.1-9.0.0.jar",
+   "sha512": "8768e1ed7c06a09fd4df3f16a8be7680f19c632240ccc3662df9e42572035a3e5957327e77f88c987f2fb6a284f1e2c8b8b6ad1f23e46be36e0adda60bbe2791",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "FarmersDelight-1.20.1-1.3.4.jar",
+   "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/SiIpcZzM/FarmersDelight-1.20.1-1.3.4.jar",
+   "sha512": "932ae0ab95fa0755bb5a79fbf1d1e31d0e86f3c0f5186796ed06973a3019a618ee8c66a4eae5b901909aed6232abb2bd3b1ff0e1905f74fc70644fada94a80b5",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "faunaengine-1.3+1.20.1-forge.jar",
+   "url": "https://cdn.modrinth.com/data/94WRYNtT/versions/98U2IeKC/faunaengine-1.3%2B1.20.1-forge.jar",
+   "sha512": "6fa7826867aa4b116a8fea9cf22d0116675f9a27e04ad99600c4b21c3b7b7b3cdc72b00779daa5ad047fee293f5d065fd2382ca04bb9f01025974b46dbcc8063",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "ferritecore-6.0.1-forge.jar",
+   "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar",
+   "sha512": "a1960a7c03dc32d4ccaccaf28afdd9b078758bbd62d15a91d4039a83fa9397a098e89b69591f6bd5190254d9ee97e502504154b9aec764adb8c65f000b75ba2c",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "fishermans_haven-3.0507-forge-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/cNrIBpSY/versions/TPUAFMog/fishermans_haven-3.0507-forge-1.20.1.jar",
+   "sha512": "6ce371d696ece3c81af0e265188549a39a70acc7a323e56109f409c51d389bfbfd04846993c24a0bfb6604e81e911cd6f7ad979be482ba58ef5116bdefa88122",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "fossil-forge-1.20.1-9.3.4.0.jar",
+   "url": "https://cdn.modrinth.com/data/IJY7IqPP/versions/ChiOT0xS/fossil-forge-1.20.1-9.3.4.0.jar",
+   "sha512": "e3f4b813b0c389a1f58079fe62285ac3d036956e6296f5c08361bb2d70ca445b6b09750ff6b00e4b36512c3423f206be933d47fe292b2d5e1389ff31372e5fae",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "fragmentum-5.3.0+1.20.1-forge.jar",
+   "url": "https://cdn.modrinth.com/data/49C5QgTK/versions/fDDjfhUX/fragmentum-5.3.0%2B1.20.1-forge.jar",
+   "sha512": "398f2ba946e76be3bce3333e0cf46ed5cf9d50dbb692757cd32ee84742b10a091d3baa21f42719c19d50ee6fd96eba370a963996d5d652b7f52dd0e8b91cfdb8",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "fusion-1.3.16-forge-mc1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/w0vXLzFW/fusion-1.3.16-forge-mc1.20.1.jar",
+   "sha512": "f55395f2dde88e9bc222d0130250ec510dc07e8a670fa3aab003666d104b296c762dd5a462326615fc7832e5f58ea35297f4760f268f16663b9c6835dcff8bdc",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "fzzy_config-0.7.7+1.20.1+forge.jar",
+   "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/53kg5uoF/fzzy_config-0.7.7%2B1.20.1%2Bforge.jar",
+   "sha512": "d082b2fcdd2411312f0ce096c35e6167c453f85c979c4273cc92cf246cd0855d825865d79d47933a1bf3f1caaaf17b5a9415d4cb58ace26582434843380e3c1d",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "gardentrails-forge-1.20.1-0.1.12.jar",
+   "url": "https://cdn.modrinth.com/data/oEUTaykr/versions/wVgpXFQU/gardentrails-forge-1.20.1-0.1.12.jar",
+   "sha512": "66d66eeef5ccbe83ea056a4b6fe1d73ec9de5471c86f16ed9bca47857d6cb7e51edffed4154a528231f9b1a44cf647e1f00a484b17266e12197b1509f075f070",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "geckolib-forge-1.20.1-4.8.4.jar",
+   "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/aC5KMoNg/geckolib-forge-1.20.1-4.8.4.jar",
+   "sha512": "443a321a293e3cb92fbbc3c97a38b179a45d1db703cd7bdb123270a9e04e7b7d67d5b06cd8e77a6d4d9139e033e901b9660cccf53ad5f9beaae6d06eae68febf",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "GlitchCore-forge-1.20.1-0.0.1.1.jar",
+   "url": "https://cdn.modrinth.com/data/s3dmwKy5/versions/pYPZ5MNI/GlitchCore-forge-1.20.1-0.0.1.1.jar",
+   "sha512": "f4d9ec11b9604f59552cbecf4099600e7adef993cff37af0badac29505bd47aa9615acd140ee808b51754b048c2d61e2f942f656ff391df1e080cbffdfec5112",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "gravestone-forge-1.20.1-1.0.35.jar",
+   "url": "https://cdn.modrinth.com/data/RYtXKJPr/versions/q9kZE5Xo/gravestone-forge-1.20.1-1.0.35.jar",
+   "sha512": "0f1b3f80ddb2fc76cfe64a52d9cc6a04b57151d592d4f85dd03f5714d6917a1e5e7c0fc1a572c9cf2e307e8008743f0a6872fd5875380995cccaccd3e5e084ab",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "guardvillagers-1.20.1-1.6.19.jar",
+   "url": "https://cdn.modrinth.com/data/H1sntfo8/versions/zCzBkn3R/guardvillagers-1.20.1-1.6.19.jar",
+   "sha512": "8c4aa8a0b9ea3611ebe479b42bf642fd664d34d30574d9dfe86f9d498a81ca07b889f6618f77def94625a3fca78a6d992066e3cf519587c2c09d3f599d8c3ef7",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "handcrafted-forge-1.20.1-3.0.6.jar",
+   "url": "https://cdn.modrinth.com/data/pJmCFF0p/versions/N7wZwOFy/handcrafted-forge-1.20.1-3.0.6.jar",
+   "sha512": "d3c2eb6fad0c274d4ce9e121749252bcbc19a1b0ff5b619255a08f22e3aade51d3f3fd454712de5b1cb8242e78c2f320ab99d2c94f96f372b4089dbc66a8d78e",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "handson_delight-forge-1.20.1-1.5.0.jar",
+   "url": "https://raw.githubusercontent.com/KappaGPrime/iFoderi-modpack/main/librerie/handson_delight-forge-1.20.1-1.5.0.jar",
+   "sha512": "11b76e171c8a4e0530a194af7c4709d5377bdbf04c3577482ef70b075fcc79d18acc26813ad34967e019238c04f48096e846f11ad8ac99708683a0cad6c2fbdd",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+   "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/rvsLEEZU/ImmediatelyFast-Forge-1.5.5%2B1.20.4.jar",
+   "sha512": "8fab0605880f6b3875dc6d9d7bc8d69612a3e61a0bfc5adeac3240248715042f04885a09bc4d29383ab809cfc536dff84c6150af56ebd8f08128a1c42909c323",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "immersive_aircraft-1.5.0+1.20.1-forge.jar",
+   "url": "https://cdn.modrinth.com/data/x3HZvrj6/versions/aDUlOdzA/immersive_aircraft-1.5.0%2B1.20.1-forge.jar",
+   "sha512": "3c51cc0e056543226c6768117f88201921613df044bb344527855e368573e5f23a88bca890ea10a236f372fca8fdf5c8424d972e57d699134474b6e3f601cc13",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "immersive_cooking-v2.0.1.jar",
+   "url": "https://cdn.modrinth.com/data/6Pk9uXBE/versions/VJrrMSe7/immersive_cooking-v2.0.1.jar",
+   "sha512": "e58c0343d19c8fa478da8701cd28398fa8d5415cba403e98a7044d6be826e842a4e01a972bd9a740ab3836aa13fc0f92e205faf23d75be1fee7ecceeeef460d6",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "immersive_paintings-0.6.13+1.20.1-forge.jar",
+   "url": "https://cdn.modrinth.com/data/6txNkua3/versions/DYpJU8lA/immersive_paintings-0.6.13%2B1.20.1-forge.jar",
+   "sha512": "a61369c5c9b18c4830f314b96c5d2081fd5107b0d560808753e3697868ac1e95b7e962507d269b134c0987e8a6eb32feb25358f2ce1d7a1e218db01914bd4022",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "immersive_weathering-1.20.1-2.0.5-forge.jar",
+   "url": "https://cdn.modrinth.com/data/jkskOO9i/versions/Fl2lADP9/immersive_weathering-1.20.1-2.0.5-forge.jar",
+   "sha512": "4715d06078855f65d585530453deed62ca55e66ed9455e56dff77294a17c5106ab7aa9d117f34629d4d7b420b1b6e379b8d60e231d6327a9cb0a847aabab0e33",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "immersivelanterns-forge-1.0.6-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/vskzdsyT/versions/bKAfmaXM/immersivelanterns-forge-1.0.6-1.20.1.jar",
+   "sha512": "b6828aadd8570cdef43275fd527731c365110dabc6a6b797d2165f8db9c0173b1bad188b824b87aeb35ad7fe763ffb07eef4f60cbc434308b183430039546133",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "Incendium_1.20.x_v5.3.5.jar",
+   "url": "https://cdn.modrinth.com/data/ZVzW5oNS/versions/uUqarp2H/Incendium_1.20.x_v5.3.5.jar",
+   "sha512": "04944dcbf3aa7ee8ea8785549e00f74a417ca17aa5760593e39090733ab0a9e38ebce078e4f5af544030759a5459c371003601ff5a7feebbc09765f8c712bb25",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "InventoryProfilesNext-forge-1.20-1.10.20.jar",
+   "url": "https://cdn.modrinth.com/data/O7RBXm3n/versions/CrtAI3P9/InventoryProfilesNext-forge-1.20-1.10.20.jar",
+   "sha512": "8d2ecb06d6cebe56b1e55c1cf535bd4aefd8c1bd7642741435ea0c07a1073e275c40c6b2bfd9c3f2d8fd73b711422e4e2b5e39f84ae756028517715633ed5658",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "irons_lib-1.20.1-2.2.0.jar",
+   "url": "https://cdn.modrinth.com/data/9nfaJPtX/versions/6HqXQkgC/irons_lib-1.20.1-2.2.0.jar",
+   "sha512": "5d3ce588f692233672f5059e527fa093a3a3d40f2121a90101aa5c815c1677dc9d5eeca0528a010c0ad6d417b244943fc935bc093e66af72c9a6e1b0b674eeab",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "irons_spellbooks-1.20.1-3.16.3.jar",
+   "url": "https://cdn.modrinth.com/data/s4OWxYQQ/versions/hZaEegS9/irons_spellbooks-1.20.1-3.16.3.jar",
+   "sha512": "a699631fa56568d39a30773b8fe96d7a49f1cd7f8e243340ce7ad91b09ccf49c9a6802a944f4bd04b2d88d9fc796a70add1d18d8f326bb2be238b02a8c8076da",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "Jade-1.20.1-Forge-11.13.3.jar",
+   "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/xJQHCmWJ/Jade-1.20.1-Forge-11.13.3.jar",
+   "sha512": "72025c4ad6d26522bafe3d5d6ac9d4702c006a868312cb34df8a7a2398a4618205839607b129c167fd176e58cb7655f08e3afbf1993925c80d4fcc559c45a037",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "jei-1.20.1-forge-15.62.0.219.jar",
+   "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/uyTkeINn/jei-1.20.1-forge-15.62.0.219.jar",
+   "sha512": "572918aad9d26b3308e99ba83b154644b15818519e1f8206e9a22022ff0888c62b4d8016edf806e96f238e839e41a45a4eaa9868d45ae4514bf8f91164533c68",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "kotlinforforge-4.12.0-all.jar",
+   "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/Zsh14XeQ/kotlinforforge-4.12.0-all.jar",
+   "sha512": "767f40030ed4b370a3838fa65ae1b79974f31979342fff7cc834a0d5f39eb28612642519352ff2a1dd5226ce1f745f8b3156ee3625ffde01219137d064c1ee40",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "L_Enders_Cataclysm-3.31.jar",
+   "url": "https://cdn.modrinth.com/data/46KJle7n/versions/C3H0azzB/L_Enders_Cataclysm-3.31.jar",
+   "sha512": "0dccedd79e3e555f5a38075612d91aec23e1f6ca674e7637ea88c669095b44554385abb75826dfa5a0170585c6b3c3b6d9465bed049c0186d80f75d88f45c5e8",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "letsdo-furniture-forge-1.0.4.jar",
+   "url": "https://cdn.modrinth.com/data/3JQDJrYW/versions/CGCP1SRw/letsdo-furniture-forge-1.0.4.jar",
+   "sha512": "8d0bbd954f9616b20b2a32cba9cde34d19f2a3465517e7c1227e9ff6dfd6fd6adb59377524c7776bd5c8e8074c26bd79ca48b4de0fceaf177727f5d9d9b2efda",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "lexiconfig-forge-1.4.21-epic.jar",
+   "url": "https://cdn.modrinth.com/data/D157Rgyf/versions/ETnNoR2R/lexiconfig-forge-1.4.21-epic.jar",
+   "sha512": "48b708d692c6a7c143d14a3e32d8ea016336fc5fd5ac59f65fc2913bc302e3d5ae9ddea4c09e7f886e5bbf277bb9e935c1fc3fa425f15773e233e84bd448356b",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "libIPN-forge-1.20-4.0.2.jar",
+   "url": "https://cdn.modrinth.com/data/onSQdWhM/versions/pdAXmKcS/libIPN-forge-1.20-4.0.2.jar",
+   "sha512": "be677ed6dd4aa60a67ec1b83c89db8ed7460c34f54e5783df94245b9e0a5af9d3e12ebb322cb04210dfaa6527ad1e555a998931adfd69c5a4c57ac0e4dc15819",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "lionfishapi-3.0.jar",
+   "url": "https://cdn.modrinth.com/data/FoVacERa/versions/CPftDBcY/lionfishapi-3.0.jar",
+   "sha512": "a7cf6c9bf27a77b45efe434a166f9c99efdb6db14e5d88ce8417c6364aea9d250a9f43627e9e0ac162e106517fccf51cebb5035852c8449fb7fb299a083770c4",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "lithostitched-forge-1.20.1-1.4.12.jar",
+   "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/Uqt1Zm1l/lithostitched-forge-1.20.1-1.4.12.jar",
+   "sha512": "bb96c8518cf0ccfa1210fee4f01ff38cbee09c3b7f82df330cef8fe4d2c8cfca19a1c7d36136fdd3f23804cb814317de99f907cd5880a8bf1229397e0b2ffc25",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "mcef-forge-2.1.4-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/TObQ0HxZ/versions/UZNBhFta/mcef-forge-2.1.4-1.20.1.jar",
+   "sha512": "e14a3bfaf174e7b3522e56982c40cbdc355fbd0c4e1131219101a3fbd07d67cd23b7abbf6c72464ae66fadefc215028dcd86aaaba6145d7845fa1cfe8828c087",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "memoryleakfix-forge-1.17+-1.1.5.jar",
+   "url": "https://cdn.modrinth.com/data/NRjRiSSD/versions/3w0IxNtk/memoryleakfix-forge-1.17%2B-1.1.5.jar",
+   "sha512": "f4d7b0eb70a605ffb81bebd24fd125d8c0bc7917c3e00f27bee64988836323de5a3d205e89a4a5f8ae75741ca874f62996e7c8e5ed489dc3c1824337e93d263f",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "mezz_config-1.20.1-forge-0.6.8.jar",
+   "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/EAG7rQQs/mezz_config-1.20.1-forge-0.6.8.jar",
+   "sha512": "6e60ca9410fe80b8a61c2da755c4a540b1623ad4dc79d9372d7cb5ad0ba669ffead6e32a8e2d93fdc8e3a7a0a12fee6abd31b194d8ae902ef0462d730bd2270c",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "minevegas-casino-neoforge-1.20.1-1.0.1.jar",
+   "url": "https://raw.githubusercontent.com/KappaGPrime/iFoderi-modpack/main/librerie/minevegas-casino-neoforge-1.20.1-1.0.1.jar",
+   "sha512": "27ec3630c4eb02512fdf0e663e54bc5423cdd9d0b121bf73623309918f7effaacdee04e5ff37024a0f9989c66c975767e3887a3166b70e756e1c898c47b54be3",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "modder_name_lib-1.20.1-forge-2026.08.31.jar",
+   "url": "https://cdn.modrinth.com/data/zSoTsKbP/versions/9wIgtf3P/modder_name_lib-1.20.1-forge-2026.08.31.jar",
+   "sha512": "6e319e2b0b0c56e8eb247abbc8f588a1007a2ebef31d20906f7fe479997328653ef29212cc6828b42f0dbea823dd2a741ffb4dd0ec2f79477e8ff8cdbc49f5f7",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "modernfix-forge-5.27.88+mc1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bDP3S7Vh/modernfix-forge-5.27.88%2Bmc1.20.1.jar",
+   "sha512": "f972dcf51fbe55568e11746f2cb39cfc9f477e3b6068f77e2e058b21bc8d3d9138f10744de0609842d65d75f439c4ef09fb19274a9480fad0bb57c1f61cfef3e",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "moonlight-1.20-2.16.36-forge.jar",
+   "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/hzhhCbQ3/moonlight-1.20-2.16.36-forge.jar",
+   "sha512": "93f4c8d5f952eda10e82fa6b8ac221cc51b0ca79d421c7d48858a17f57b260539e47e9034bbac189d727a5d092bd737ebe53de9f0185964b4ce127ba46203af7",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "morehitboxes-forge-1.20.1-1.9.2.jar",
+   "url": "https://cdn.modrinth.com/data/BOVAW87Z/versions/dPJQUPu9/morehitboxes-forge-1.20.1-1.9.2.jar",
+   "sha512": "4540869971009de3cc2c895a61fa1b84a715245202788df7124b6f5a31b82ca9854a2f1a8f14e8033d24669557cf31469d7ce61a0a4c68e90f3cfb83acc007f9",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "moreprotectables-1.20.1-1.2.3.10.jar",
+   "url": "https://cdn.modrinth.com/data/KnaNFo7k/versions/4mxLvVmY/moreprotectables-1.20.1-1.2.3.10.jar",
+   "sha512": "88818cdc83097a4b540444e0fcac6ffc1cf50c67edeaebac38531cf1a1cf707528ed638f2c151f3772b984dfbfb987b8f6da76d46ab186b8e3cc18f61db8618e",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+   "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/7JVXOe3K/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+   "sha512": "a3bb0272c0a1a3be9250dfee030bb8f86217fa6a32bd534be8c940fdd8c466c800c2df85874877983ced36ecfc28c8ced6c0d42107c1ab621385b4be9a7c65eb",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "movingelevators-1.4.12-forge-mc1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/9KZOe6HD/versions/noPT9kd8/movingelevators-1.4.12-forge-mc1.20.1.jar",
+   "sha512": "4b807ff88b7caab9eb72bb2d1f1f36d42b9182c38d96179421fd93bd625ee18c4a3ec6c75a4e603535fbec9ae2a21006da21a4b6338439b4f1c8935ea0693b64",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "MutantMonsters-v8.0.8-1.20.1-Forge.jar",
+   "url": "https://cdn.modrinth.com/data/derP0ten/versions/CUgYzMnF/MutantMonsters-v8.0.8-1.20.1-Forge.jar",
+   "sha512": "ff1b7de6461f37c1a12b96efd2e6d4eed3eb0099debecf9eb63eab85f1ce7d9d87c157d2d5da953b3d99642569ef3bc2b410623145fe7a671343d2aa471f6618",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "nirvana-forge-1.2.5.jar",
+   "url": "https://cdn.modrinth.com/data/7vLeZs9H/versions/N9rvH8VQ/nirvana-forge-1.2.5.jar",
+   "sha512": "7e3fef8274cbf01fad36ad8fdb862174fc1c9b7715509aedd36b7f4fa87301747f5f2ee0a60658d28bca197c665b30f72b9cba806bdfec6e0ddf453b8ea873d9",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "noisium-forge-2.3.0+mc1.20-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/KuNKN7d2/versions/gbYUKrDP/noisium-forge-2.3.0%2Bmc1.20-1.20.1.jar",
+   "sha512": "5bc43bc1b748edcd63d074a8bb14d393d986c51e1933e1f38cd7a2dd2fd70dba5a46a6415f46d4a52c68e7e1e9ce101e54376ad04273df958608e2fdb43db502",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "notenoughanimations-forge-1.12.7-mc1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/3YRHi2mE/notenoughanimations-forge-1.12.7-mc1.20.1.jar",
+   "sha512": "fbbb1d48be8bcae77435a6102d1c12a0df156df79dd91de7d7d95e55f9cdfae2026b487fbff86b6ec78fcb487f921cd0ac14cff220a93a64618bbf554e789ace",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "oculus-mc1.20.1-1.8.0.jar",
+   "url": "https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar",
+   "sha512": "1bb4ac77400d6684347988ed298a692c2cb15cf7923693607eb8739b171a20fef7412259e9e157111d9ce21779badab386029956f7d2283a9e611722a373e9d5",
+   "side": "both",
+   "varianti": [
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+   "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/xe2EVE6q/player-animation-lib-forge-1.0.2-rc1%2B1.20.jar",
+   "sha512": "cb9f6a3aaa943823a85fdd716ddb3c7623af2b3520926c3a98d170c52d31908894808fb61c52bea39bae622dbab59d50b4bad56f7ca0533a9c3350d412c33729",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "polymorph-forge-0.49.11+1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/5lNATnbO/polymorph-forge-0.49.11%2B1.20.1.jar",
+   "sha512": "807b830ece5f2569682b16471263fdc589db41403ba49ec1b92d6c88043ec3cdc5b912be5e112fb1f1933654b428d26d9f707b64c2c3abf00480dd4611e4905f",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "PuzzlesLib-v8.1.36-1.20.1-Forge.jar",
+   "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/hOfDHA4g/PuzzlesLib-v8.1.36-1.20.1-Forge.jar",
+   "sha512": "232c7c052c32d07bbb9daa02e16eab3ff45d41cf91488dca79e099965cb33983b09554c758c7e0df0516c33a9327880068ceb167ed3f0df60d590588aad55d99",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "Quark-4.0-462.jar",
+   "url": "https://cdn.modrinth.com/data/qnQsVE2z/versions/DijQLauD/Quark-4.0-462.jar",
+   "sha512": "585b182ccd51066e841141c9bc74fe8b820df86119828b7542b56771c3fcaf8bcc92f9d67f4e87736e82a45bb9166f71c015b95e230f964215290707b6475eed",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "radium-mc1.20.1-0.12.4+git.26c9d8e.jar",
+   "url": "https://cdn.modrinth.com/data/2gvRmQXx/versions/n947JjJH/radium-mc1.20.1-0.12.4%2Bgit.26c9d8e.jar",
+   "sha512": "7b59c491d72801257c740626faab8c14ed580db28493c474147341531bca3de5ea822d4042d3786ae619449b6f6ffc1001a1cdc1b9276ec900e57ab17dd8989a",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "rebind_narrator-1.20.1-forge-2026.08.31.jar",
+   "url": "https://cdn.modrinth.com/data/qw2Ls89j/versions/1smG4oYg/rebind_narrator-1.20.1-forge-2026.08.31.jar",
+   "sha512": "778f788f736df2b2fa570a22dd00fd70e952eb2c545d56c3014eb8c9a3344a98ff105d49a44f511f2edc288d745a08afc47ad1c6bb210a8dddc97bf496f09747",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "reddens_stone_lanterns_1.0.3-forge1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/plgWdsGJ/versions/G4tyc4Ir/reddens_stone_lanterns_1.0.3-forge1.20.1.jar",
+   "sha512": "cc5e1226bd6914277a4afa3ca6cd3105bc876191c9e25fd10d18928062f62e8822fe664f3c1accb75afd8c95416a6b0435ca4663be605ccd32b684634920df25",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "resourcefulconfig-forge-1.20.1-2.1.3.jar",
+   "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/DERs8u7v/resourcefulconfig-forge-1.20.1-2.1.3.jar",
+   "sha512": "2e05fe27529d00d7808a83dbe0c475a0fb96a20ebfd5c9767f4cc8dcd9a865e20a18de41fb9ed710e5cd2e0211c30303b43c1f22702af1d50ee7212ad83a54d3",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "resourcefullib-forge-1.20.1-2.1.29.jar",
+   "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/OhsHaCcW/resourcefullib-forge-1.20.1-2.1.29.jar",
+   "sha512": "8dbe951d431545a7d18081a8b11a52a248e6d8ff9862ae6462b0f5a6f57ff523af12704c3adb071ae99a7c5c1dd895bd7875dea59f9c4956c1597a668b6e8820",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "Searchables-forge-1.20.1-1.0.3.jar",
+   "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/PM9yAW1G/Searchables-forge-1.20.1-1.0.3.jar",
+   "sha512": "185617d6d446f3d4ef6c7d5c6ee4e2fb731a89f7495157313b21292ec6b8e3dbcc10c0379ab49ecb2d0c64d0a78df74750d7f7336d5e6c43516a7c92f278c0a2",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "SereneSeasons-forge-1.20.1-9.1.0.3.jar",
+   "url": "https://cdn.modrinth.com/data/e0bNACJD/versions/WMrhrybF/SereneSeasons-forge-1.20.1-9.1.0.3.jar",
+   "sha512": "038af92c577c3cf71a4cfd2a388641c7b942bee61f47982e269395eb46147083f5e492f83829ab4af6d95a7b8a7c926a6250539ff1a52d6c30970f544dc4873b",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "ShoulderSurfing-Forge-1.20.1-5.2.0.jar",
+   "url": "https://cdn.modrinth.com/data/kepjj2sy/versions/mswaiBSo/ShoulderSurfing-Forge-1.20.1-5.2.0.jar",
+   "sha512": "c8e4d88012f0c10b56547bed73525dae0a007225afe2093405b158819d16b8d402b2dce839b0800a14eff3b9a81b9ff249b5918061c45431addbf65f47cd615f",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "simplemegaphone-forge-1.0.0-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/skfbT4IB/versions/IP8nWuEm/simplemegaphone-forge-1.0.0-1.20.1.jar",
+   "sha512": "02accb76c4728a8d333efc0e9517253682fab5f36ac02a304ed07ba1cc2784ee5c9f16418141e23ec72fd5488a1ccde1e94718cb669ace49a4720e0e5c226979",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "simpleradio-forge-1.20.1-4.5.7.9.jar",
+   "url": "https://cdn.modrinth.com/data/S7b8mMXS/versions/etr8iUWv/simpleradio-forge-1.20.1-4.5.7.9.jar",
+   "sha512": "9b940161c02995c9c6827f78d3a7ac21d4b6d0084d72dbcb7318b16fc7db4e73c3a765f0267e41c728e08a67a6b9d53053c225d9b56fc375b44e69a602db0b99",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "SimplyTooltips-forge-0.1.5-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/6avVoBVB/versions/s87jNabF/SimplyTooltips-forge-0.1.5-1.20.1.jar",
+   "sha512": "802790a630344de51c74f30e02ac1a2454b6dbc8450e7ea0101495a9196a7d320ad746b4a4628fa43f6e615b6bf15acd9574791c69c4ce5caea756e71dfc5895",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/PxQSWIcD/versions/I156ee3A/sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
+   "sha512": "b8527199be5a8b4bc758a4f320586b5886e6ff657718f52d464386b1e3c695d7bfe644e2ef9487a869c93c0866818995ecd47b9e1a19054929242682e37f58b7",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "sodiumextras-forge-1.0.7-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/vqqx0QiE/versions/VNFB2Vgv/sodiumextras-forge-1.0.7-1.20.1.jar",
+   "sha512": "47f298943079eb6b8f5222cbb093fec0c29c86a6f68e8000545059d64ff5c4cbf76fa774565a0d4d89d1fb0a278b62292f7619fb818e4fdfd9f01a637e7fcbfb",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/Es5v4eyq/versions/d0EFLitO/sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
+   "sha512": "20b11f1582df3df3d351e0cffcfc8b97453e2d73164fbad46d3f4eb960cab57d8f708d84b818782ef019d5cd9494ce001161f753623680516a191d6f510ebb79",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "sophisticatedbackpacks-1.20.1-3.26.9.2194.jar",
+   "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/nSVHlIzZ/sophisticatedbackpacks-1.20.1-3.26.9.2194.jar",
+   "sha512": "6d78f290fd4acb5e856da8e7f105d626fbb8d416439b2676f89f4239b56f3c146c1bd9df2a2119a07df24904bc4a598eeb8c17389424f75d18845564f01b9c98",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "sophisticatedcore-1.20.1-1.5.10.2402.jar",
+   "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/e0UoBJSs/sophisticatedcore-1.20.1-1.5.10.2402.jar",
+   "sha512": "ebd2ce259afbca4727f01a4fbc4bc94fdc16af76e77f75fd3890178f3182376b0d41cf9295c1ee173087de6cb8736372c818118271ca6a047cbbfaa51f839b3a",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "sophisticatedstorage-1.20.1-1.5.6.2183.jar",
+   "url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/vFpp1Lw7/sophisticatedstorage-1.20.1-1.5.6.2183.jar",
+   "sha512": "57e6788ac2406f7c30ba4fee1f73d8bc3bd1b4bd3e1d952339407ee572e3166f856ad961ce22eb2bbd7f3ec41704fb9cfa46e7ec87c87ecb1ddc00baa223adc8",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+   "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/x0sJ9PeR/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+   "sha512": "5509a7b51ec1d57aae2af0a0200bda474539fcfe28303f3ff0158ba95b8e7a88ae023d8a9bd97d4626a6a8ce809506e19cdcb05b76e8be5bf8a0450c5d6a46b1",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "spark-1.10.53-forge.jar",
+   "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/4FXHDE9F/spark-1.10.53-forge.jar",
+   "sha512": "15c6a3753dcba380624643a1e19c856240e8f6bed280f908e1be12c6154a86284ac86405c806273842975e0b7270af93ea9b1db5cf575a3853e54e1088cf7343",
+   "side": "client",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "Stellarity-v2-0e.jar",
+   "url": "https://cdn.modrinth.com/data/bZgeDzN8/versions/RKcXZAPf/Stellarity-v2-0e.jar",
+   "sha512": "ea0233799a8919fc6c701751b7977ec2387b2b17a89cd0d7fa5dd8ac044bae5036886100819332944c7a55b7236963e8c2123a76a0b38ec773d85c4bdff50568",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "Structory_1.20.x_v1.3.5.jar",
+   "url": "https://cdn.modrinth.com/data/aKCwCJlY/versions/FkaSuQb0/Structory_1.20.x_v1.3.5.jar",
+   "sha512": "2239b6232b32b1358f56c8095b855b7ad3032cc872e2089359682b31dc16b7cad316ba601bfcfe314ab32a51f26cb5a4eb12d27d62a8c879eeda45a251d5839a",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "structure_layout_optimizer-forge-1.0.12.jar",
+   "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/h6AhmnSU/structure_layout_optimizer-forge-1.0.12.jar",
+   "sha512": "75c1ad58ca54792bd99762c8e5b09338a29efa0dc5685200e3980c7eae10489a94c93174860ea6ce689275b0f830b3ad101189e5cfa8a2c2a5e36e7fbc754941",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "SubtleEffects-forge-1.20.1-1.15.1-hotfix.1.jar",
+   "url": "https://cdn.modrinth.com/data/4q8UOK1d/versions/Ztgv9kkz/SubtleEffects-forge-1.20.1-1.15.1-hotfix.1.jar",
+   "sha512": "d2bd93d7172ee644f811542051797c96eec05c3a228c45889dad7ebfa8fc74472c0f73e5ad6d2b76bd945bafbca5bd013bd0f1806a8fa1b769aaa26775a780d3",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+   "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/ZKor79dR/supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+   "sha512": "476595aacc7c66a0cf7bcd56143975122ea54ae4c5b61a232d3b0b9b1e3c013575efcc05de31a5d2c4e129542bfd8ae255a25d1486a4e08961cc4a303940fd19",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "supermartijn642corelib-1.1.25a-forge-mc1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/eTAXn3Y2/supermartijn642corelib-1.1.25a-forge-mc1.20.1.jar",
+   "sha512": "c45965f8ab4d5a5d3223c5efad5f04c5d26c01c1af546cc771f71c76d024c231519b2af07bee8f8f9ad32832617c44d90eb22a88958f9b1a2efcc7ad1e288cd8",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "supplementaries-1.20-3.1.44-forge.jar",
+   "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/foXRPXFH/supplementaries-1.20-3.1.44-forge.jar",
+   "sha512": "c8307fb766723b4a91fe1237de79894c162ecd26575d56690249876f186f3285b16a2ad2b1ef6c1356d843514b57734a15e3420bb5dcf7c4bd78770a0d51fa7e",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "tectonic-3.0.17-forge-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/lWDHr9jE/versions/KLmvRxwh/tectonic-3.0.17-forge-1.20.1.jar",
+   "sha512": "96840393db8e50645d80ee1a04fdecf11b8e9ce5aa807fc1be626429d874fd5b7cb57a6ed8d7d7e2448a3e3f43ef3826f33abeafd430c6d852cb1b1af6c793b2",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "TerraBlender-forge-1.20.1-3.0.1.11.jar",
+   "url": "https://cdn.modrinth.com/data/kkmrDlKT/versions/IfcgopfA/TerraBlender-forge-1.20.1-3.0.1.11.jar",
+   "sha512": "a784082052e229167f52f01a4ec5d0a7d94a27f2832f5df6918a99f5b680818c8d7c0116fd4897cdff044e9d2bc3129a13ba1454d1cd3ec9d851260d8c2c97fc",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "Terralith_1.20.x_v2.5.4.jar",
+   "url": "https://cdn.modrinth.com/data/8oi3bsk5/versions/WeYhEb5d/Terralith_1.20.x_v2.5.4.jar",
+   "sha512": "885e171d8b34aae7e142f082d0364285ec5a8e8342f11c60d341f7a94083d5a42c4e30612fe4f9f64d57b484396a3dff3a224e2a2497d4ced8d22f2ad6cd561d",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "the_deep_void-1.99.5-forge-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/gFlYdPkO/versions/pJORoRzo/the_deep_void-1.99.5-forge-1.20.1.jar",
+   "sha512": "f6bbcab7d4f98559c5403ee805879d4a2e59f68febb3077ebea768f7ba9679932443a3df89b47c812e34f73f67a3511a6a6089d19e0a45880e1c64ad4cd190de",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "toms_storage-1.20-1.7.1.jar",
+   "url": "https://cdn.modrinth.com/data/XZNI4Cpy/versions/XELeoPjZ/toms_storage-1.20-1.7.1.jar",
+   "sha512": "ac5a057a9fdafa851fca05be77ba68548082119e0b7ac19f2197e418da703bf60f341e65ec76ddc73003682b89159850f6b9dff65147df3c0c9b8e6f58460ce0",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "trashslot-forge-1.20.1-15.1.5.jar",
+   "url": "https://cdn.modrinth.com/data/vRYk0bv7/versions/r0K8IYd7/trashslot-forge-1.20.1-15.1.5.jar",
+   "sha512": "ce2ca0171e87eebe2d048202bfaa634537dabe96b16836f8025c1f48a8509aa2ae4494e00eddab794399c630d052530982507e269b12be12282a1d017f69b2cf",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "trueuuid-1.3.0-forge-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/fMgRLYNA/versions/DBcYjyan/trueuuid-1.3.0-forge-1.20.1.jar",
+   "sha512": "a8e2800e80f602d4f496f2356e9c3b437f21c9ea864416fde49d80075fbb5535f0e0d3d5250b5b009058b8dff4812fb8e0d6df8f361fcb25b6d409e36abd71b3",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "txnilib-forge-1.0.24-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/vBbPDuOs/versions/kQ8qnDHA/txnilib-forge-1.0.24-1.20.1.jar",
+   "sha512": "06881ae202d9903909c34a1742f38308f7a04e4ed9c5eb3bd09441920d2666c6f4ee54b38ed3688b612ade5a06d2a35b45fad8a232c4e8f7f6bf527f082f6bc9",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "voicechat-forge-1.20.1-2.6.24.jar",
+   "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/lWvbAZ3P/voicechat-forge-1.20.1-2.6.24.jar",
+   "sha512": "a38c87c5030a6f7a3d4672f3a4d48c29fd7470999493d3204077313ce46f00f32cb4f8657a50763f66fb1cf817a643ccc3b2496b5c67e118fb827569c2acdd69",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "watermedia-2.1.37.jar",
+   "url": "https://cdn.modrinth.com/data/G922NeHS/versions/fB0LmHnR/watermedia-2.1.37.jar",
+   "sha512": "d2bdadbb352c415e04aecf130759949f1081f8f410a4019b3b885a4e05a6ce9f6144dfb7c707685dad0f9b26c04e4a26dff5c3897d057b96cf4cec1384a148bb",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "waystones-forge-1.20.1-14.1.21.jar",
+   "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/Y0IgdaoP/waystones-forge-1.20.1-14.1.21.jar",
+   "sha512": "3798eef2f81c2f6066d9dc2dc22bbe9d1c4b62d5aa494c592ffe67ee7f4fb8021361505b3c0b1358d4f9af27e50b1f12d29afb3b4b0b362b5ab227e8be171047",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "WeaponsOfMiracles-2.0.171-mc1.20.1-forge.jar",
+   "url": "https://cdn.modrinth.com/data/oWx9p4ug/versions/nf0AyjKh/WeaponsOfMiracles-2.0.171-mc1.20.1-forge.jar",
+   "sha512": "60e2590e521d01338b3f1ae0b7e614c88311e6e4e3f5735f733d49c40b043a16a3832e1f25c75f94bc5702a3f4a2ee299d517fd517c19622371524bf4e42f4da",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "xaerominimap-forge-1.20.1-26.6.0.jar",
+   "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/dB6E0CY9/xaerominimap-forge-1.20.1-26.6.0.jar",
+   "sha512": "9c566a2b9537c37b438a38a060cc251187e6643e96522466c50c90c7fa747a4e4edc3a5fff0f31fb042e1eeefd047df2a57d1bbe6a3d741837cef8cdb6426a25",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "xaeroworldmap-forge-1.20.1-1.47.0.jar",
+   "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/KtEupJvB/xaeroworldmap-forge-1.20.1-1.47.0.jar",
+   "sha512": "a8c775ad1645cd3dc922072955fff65f7874bd6a1c99e6a61d370e7a9a5880e450ba61dafa6c719ad8f719fcff3b17ec6124b7f47288009547b4b136d81e5657",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
+   "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/sCWgXDYQ/yet_another_config_lib_v3-3.6.6%2B1.20.1-forge.jar",
+   "sha512": "7fdd923ae94c1ada9bf0524f21cdfbb4f870ea93b26d02f369829585892fc5a2f61e60f43a6686ee611ff11bde8f123f178279e2de453c8fb320264153a0e8d9",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "YungsApi-1.20-Forge-4.0.6.jar",
+   "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/PJOYAmAs/YungsApi-1.20-Forge-4.0.6.jar",
+   "sha512": "7d83d94a90e55a712f6508485c044ff202916e9b9b9166b75177cb8f2eb919543bbbe1547d11c41cfd4763820f934235f47c0b26dd9e89bc1030954afa9fb889",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+   "url": "https://cdn.modrinth.com/data/o1C1Dkj5/versions/kPiQ6v4q/YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+   "sha512": "56bd11a7aca3bacb908381a668af8f5b574c5557c21370ace783d637c949802187110a4f5dc26afae4d9af74cdf64cee81d59fac3513a9bec3f921193fc938b8",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "YungsBetterMineshafts-1.20-Forge-4.0.4.jar",
+   "url": "https://cdn.modrinth.com/data/HjmxVlSr/versions/kVO57zxB/YungsBetterMineshafts-1.20-Forge-4.0.4.jar",
+   "sha512": "1e8237e0fc4dd7e00a3ad30c5c02a82eeed63aed4544310cfdee863ac95b626874773f599779b985e6e460869804c036e1336c2720fbb34a3b09445434c063c8",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "YungsBetterStrongholds-1.20-Forge-4.0.3.jar",
+   "url": "https://cdn.modrinth.com/data/kidLKymU/versions/rwiShgsc/YungsBetterStrongholds-1.20-Forge-4.0.3.jar",
+   "sha512": "7fbb51f761ca1a514ce95e9967bcc93c09766a8929f19029390d46b18d7e876c4354d11350a5f8410dc28e485680f4eaf1019e4bd074cff34e8cfc5b232480d4",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "Zeta-1.0-31.jar",
+   "url": "https://cdn.modrinth.com/data/MVARlG2f/versions/mSER3jBI/Zeta-1.0-31.jar",
+   "sha512": "0b14233864d8fdad148c33971731d8e9638d2cdceab8977162448598d78b74beb838913d445e065f6e0bf0d5cf36b8b843fc576ce47ab9899b3f2d7c713eefef",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "zoomforforge-1.0.0-forge-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/b9jSA1LQ/versions/bVZxFxwQ/zoomforforge-1.0.0-forge-1.20.1.jar",
+   "sha512": "725cb2fe4767727eaef8b5a825664e8ed242bd0c29edd4d5c2145c90f2a4dffcb9d95007a4366361d73282800b774d6b7b071c0faa59b47894ed2882a31a80a7",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "resourcepacks",
+   "file": "Alacrity Lite.zip",
+   "url": "https://cdn.modrinth.com/data/EyM9rWb2/versions/7ULrMyew/Alacrity%20Lite.zip",
+   "sha512": "d0ade8f3aef849548974d540e61cc90d76c85728086d77b99ca7914936163cf3c5fe48b43840a0fa57e912cfd4f3b45b451ed204a16fd70e37e8c13f7251fac6",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "shaderpacks",
+   "file": "photon_v1.4.zip",
+   "url": "https://cdn.modrinth.com/data/lLqFfGNs/versions/BnGklH5y/photon_v1.4.zip",
+   "sha512": "2dec87084dccf91a72a06235ecbfb3627f066699b5f70583f06077cba61433aedbfa6af28eb68bf1cdc726149cc3d9a587517cfab59e6a24e9d6a40b6874d655",
+   "side": "client",
+   "varianti": [
+    "potente"
+   ]
+  },
+  {
+   "cartella": "shaderpacks",
+   "file": "Solas Shader V3.9.zip",
+   "url": "https://cdn.modrinth.com/data/EpQFjzrQ/versions/IsqhVpb8/Solas%20Shader%20V3.9.zip",
+   "sha512": "754f88b030fc26a6284bc7fdede886af494b227a67e716ce89c8ec5a185f8ad33d0aeac573245c5e39621ac5b24b4778d50ce566647135c2f1b2f63643901c69",
+   "side": "client",
+   "varianti": [
+    "potente"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+# (10/12) Modpack iFoderi Final Dawn (leggera e potente), aggiornato da solo con packwiz.
+# - Lanciato con "url" e "nome": mette il jar nuovo di iFoderi RPG in tutte e due le versioni.
+# - A ogni modifica di finaldawn/ prova le due versioni come un giocatore (scarica tutto e controlla gli hash).
+name: Final Dawn
+
+on:
+  push:
+    branches: [main]
+    paths: ['finaldawn/**', 'tools/finaldawn.py', '.github/workflows/finaldawn.yml']
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Link (anche temporaneo) da cui scaricare il jar di iFoderi RPG"
+        required: false
+      nome:
+        description: "Nome del file, es. iFoderi-RPG-1.61.6-combo.203.jar"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: finaldawn
+  cancel-in-progress: false
+
+jobs:
+  finaldawn:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - name: Jar nuovo di iFoderi RPG
+        if: ${{ inputs.url != '' && inputs.nome != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          URL_JAR: ${{ inputs.url }}
+          NAME: ${{ inputs.nome }}
+        run: |
+          case "$NAME" in iFoderi-RPG-*.jar) ;; *) echo "Nome del jar non valido: $NAME"; exit 1;; esac
+          mkdir -p /tmp/jar && curl -sSfL -o "/tmp/jar/$NAME" "$URL_JAR"
+          unzip -tq "/tmp/jar/$NAME" > /dev/null
+          VER=${NAME#iFoderi-RPG-}; VER=${VER%.jar}
+          TAG="ifoderi-$VER"
+          gh release view "$TAG" > /dev/null 2>&1 || gh release create "$TAG" --title "iFoderi RPG $VER" --notes "Jar per il modpack."
+          gh release upload "$TAG" "/tmp/jar/$NAME" --clobber
+          PUB="https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG/$NAME"
+          python3 tools/finaldawn.py ifoderi "/tmp/jar/$NAME" "$PUB"
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Final Dawn: iFoderi RPG $VER" || echo "Niente da aggiornare"
+          for i in 1 2 3 4 5 6; do git push -q && break; echo "push fallito ($i), riprovo"; sleep $((i * 20)); git pull -q --rebase || true; [ $i = 6 ] && exit 1; done
+      - name: Prova le due versioni come un giocatore
+        run: |
+          curl -sSfL -o /tmp/boot.jar https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar
+          python3 -m http.server 8765 > /dev/null 2>&1 &
+          sleep 2
+          for v in leggera potente; do
+            rm -rf /tmp/prova && mkdir -p /tmp/prova && cd /tmp/prova
+            cp /tmp/boot.jar packwiz-installer-bootstrap.jar
+            java -jar packwiz-installer-bootstrap.jar -g -s client "http://localhost:8765/finaldawn/$v/pack.toml"
+            N=$(ls mods/*.jar | wc -l)
+            echo "$v: $N mod"
+            ls mods | grep -i ifoderi || echo "ATTENZIONE: in $v manca iFoderi RPG"
+            test -f options.txt && test -f servers.dat
+            [ "$N" -ge 140 ] || { echo "In $v mancano delle mod!"; exit 1; }
+            cd "$GITHUB_WORKSPACE"
+          done

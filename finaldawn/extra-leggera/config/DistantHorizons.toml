@@ -1,0 +1,18 @@
+[common]
+	[common.multiThreading]
+		numberOfThreads = 2
+		threadRunTimeRatio = "0.75"
+[client]
+	[client.advanced]
+		[client.advanced.graphics]
+			enableSsao = false
+			[client.advanced.graphics.culling]
+				overdrawPrevention = "0.0"
+			[client.advanced.graphics.genericRendering]
+				enableCloudRendering = false
+			[client.advanced.graphics.quality]
+				lodChunkRenderDistanceRadius = 96
+				horizontalQuality = "LOW"
+				verticalQuality = "LOW"
+				transparency = "FAKE"
+				lodBiomeBlending = 1
