@@ -2,7 +2,7 @@
  "nome": "iFoderi Final Dawn",
  "minecraft": "1.20.1",
  "forge": "47.4.29",
- "versione": "0",
+ "versione": "1.61.6-combo.203",
  "file": [
   {
    "cartella": "mods",
@@ -636,6 +636,19 @@
    "file": "handson_delight-forge-1.20.1-1.5.0.jar",
    "url": "https://raw.githubusercontent.com/KappaGPrime/iFoderi-modpack/main/librerie/handson_delight-forge-1.20.1-1.5.0.jar",
    "sha512": "11b76e171c8a4e0530a194af7c4709d5377bdbf04c3577482ef70b075fcc79d18acc26813ad34967e019238c04f48096e846f11ad8ac99708683a0cad6c2fbdd",
+   "side": "both",
+   "varianti": [
+    "leggera",
+    "potente"
+   ]
+  },
+  {
+   "cartella": "mods",
+   "file": "iFoderi-RPG-1.61.6-combo.203.jar",
+   "id": "ifoderi-rpg",
+   "nome": "iFoderi RPG",
+   "url": "https://github.com/KappaGPrime/iFoderi-modpack/releases/download/ifoderi-1.61.6-combo.203/iFoderi-RPG-1.61.6-combo.203.jar",
+   "sha512": "5cd005e086b79e8ac8d22f83adc157fb536366110e1f375867c564c0419ee3df971995a6212c8805bcd8198c389eca2b9d2a7590694446288b40b605d0a3a8ae",
    "side": "both",
    "varianti": [
     "leggera",

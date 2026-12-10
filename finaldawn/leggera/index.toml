@@ -333,6 +333,11 @@ hash = "d35106fdde23528be7b760a7f9d65faea654da0d643ff1a784ab05002da84230"
 metafile = true
 
 [[files]]
+file = "mods/ifoderi-rpg.pw.toml"
+hash = "180649e395f80ccb16301d7e79af7a0ab587e66d1e85b727c8ac1e34bfc71ab6"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast-forge-1-5-5-1-20-4.pw.toml"
 hash = "bbbe40ae39110af67d5c2344bc0b086b9507fc0c9b092df22704b374d5b819d4"
 metafile = true
