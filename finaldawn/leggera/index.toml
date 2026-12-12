@@ -473,6 +473,11 @@ hash = "40afe1105f1d4a479aa0d3ae21b1ff0f8b5627c672cabb7ccf426c5c288cf540"
 metafile = true
 
 [[files]]
+file = "mods/mowziesmobs-1-8-2.pw.toml"
+hash = "e66de2661b3f9d677501300c243600ca176fc3fd1a86b910949d2c380167a0d5"
+metafile = true
+
+[[files]]
 file = "mods/mutantmonsters-v8-0-8-1-20-1-forge.pw.toml"
 hash = "0e561442539a2d75fad3d5ba2f3fdf14c8fdf408508bc886ef9bfdddd37fb377"
 metafile = true
