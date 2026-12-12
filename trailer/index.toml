@@ -1,0 +1,788 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/inventoryprofilesnext/integrationHints/ifoderi.json"
+hash = "54511506d2778cd2ef7b42f1d00d23165dcff47928aa35646b729458c5df79a0"
+
+[[files]]
+file = "config/modernfix-mixins.properties"
+hash = "ca92e91a2d856d42e4a5b1ba1900fbed0e942bcbeddd75c0195a2375ade75695"
+preserve = true
+
+[[files]]
+file = "config/oculus.properties"
+hash = "2d004dac4cd013c057525fc6eabbd683708b887e0c5605f34585fa45aa674176"
+preserve = true
+
+[[files]]
+file = "config/sodiumdynamiclights-client.toml"
+hash = "f5ebb4729c7ebac19e69df1953b0409b442c7ee97e85325e68e73286cb0a7851"
+preserve = true
+
+[[files]]
+file = "config/sodiumextras-client.toml"
+hash = "bc6db4ec1c113a38b417d95a5e62b218d4e0b44952ea7b0ecd037dfdbf2c6877"
+preserve = true
+
+[[files]]
+file = "config/xaero/world-map/client.cfg"
+hash = "6452c7e040f97b345cab778636ebc8f9df67fcd24364a0579678311d80a28931"
+preserve = true
+
+[[files]]
+file = "config/xaero/world-map/profiles/default.cfg"
+hash = "217e8c58397a98d1e81f8e0ab9b7f32ac70d519778fdd373406ed72ff655c865"
+preserve = true
+
+[[files]]
+file = "emotes/ifoderi_sei_sette.json"
+hash = "d9e2ccb53529bbc7af06f5632554c1ce2afda2a8fbbee3ccb23bf5570623b8ed"
+
+[[files]]
+file = "emotes/ifoderi_siuuu.json"
+hash = "6c46cf414679670ea4e859f287a91b55419808a0d1a1eef8f34259c55283405c"
+
+[[files]]
+file = "mods/1-20-1-securitycraft-v1-10-2-1.pw.toml"
+hash = "d81c465456fe76957dc386e8be9a03fa1d5d8413eea15fefe3f52972c5585ed4"
+metafile = true
+
+[[files]]
+file = "mods/alexsmobs-1-22-9.pw.toml"
+hash = "2872c2167b7ef6964b0c594855394398c415ff60db7051a93f9d6f20f009d852"
+metafile = true
+
+[[files]]
+file = "mods/amendments-1-20-2-2-6.pw.toml"
+hash = "49eb4f9e9041081a06c6b3f91685d75a9b4471d986d08fd328a9b9ce8ec032a5"
+metafile = true
+
+[[files]]
+file = "mods/appleskin-forge-mc1-20-1-2-5-1.pw.toml"
+hash = "2076dca1b96d2a1e8458c1a32b38d1a92db8cca668af983f8feee00d1a9248d9"
+metafile = true
+
+[[files]]
+file = "mods/aquamirae-forge-1-20-1-7-1-14.pw.toml"
+hash = "6df6d2cbf090e497da1692152e61e2ad29f717a8c54ba5e42e440882520cf08d"
+metafile = true
+
+[[files]]
+file = "mods/architectury-9-2-14-forge.pw.toml"
+hash = "bbc2551e8e8ab5be5ee460f9d4afc1bc54e2a0e6b8a1d6306d54f70968c0fa8a"
+metafile = true
+
+[[files]]
+file = "mods/badoptimizations-2-4-1-1-20-1.pw.toml"
+hash = "1909218cf12b6aaed23d5c2c06185500c32fa46d9023c8ec77b8158140f75dd7"
+metafile = true
+
+[[files]]
+file = "mods/balm-forge-1-20-1-7-3-44.pw.toml"
+hash = "7994098aaecc3323d5a712fc68a79c96b352007ff6810699f7abc36aa8c21317"
+metafile = true
+
+[[files]]
+file = "mods/bookofdragons-1-4-2-1-20-1.pw.toml"
+hash = "604d33eccd0ffd81f1f146e00ed273721bb38d30cfc1340d9dbbe020c49e4597"
+metafile = true
+
+[[files]]
+file = "mods/bookshelf-forge-1-20-1-20-2-15.pw.toml"
+hash = "8601dec572db7a5da81627a3c751f85408f206748580a39b38887b6a491c9cf4"
+metafile = true
+
+[[files]]
+file = "mods/bunnyhop-1-0-0.pw.toml"
+hash = "d85d81207fce2b79ce69caeaf07c45f2073b490856b25c697c638fbd3de55061"
+metafile = true
+
+[[files]]
+file = "mods/chat-heads-0-15-7-forge-1-20.pw.toml"
+hash = "a434758ec82955601a4e2c0dd6821b1c1aa902812eb95df10662ea967f461a29"
+metafile = true
+
+[[files]]
+file = "mods/citadel-2-6-3-1-20-1.pw.toml"
+hash = "61e2f26db1266d36d8faad3c0ccd4f443179d90c1c622876f2fb9be520dfed89"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config-11-1-136-forge.pw.toml"
+hash = "bfa2a1a31348ffbaffb75290cfa1fca93c5752cae2cd314880bb4fd548ca2a4f"
+metafile = true
+
+[[files]]
+file = "mods/clumps-forge-1-20-1-12-0-0-4.pw.toml"
+hash = "66e65b188f2292c3bf1da7bd6b79aa317f76d4bb870e5def1723985443692022"
+metafile = true
+
+[[files]]
+file = "mods/cluttered-forge-3-0-3-1-20-1.pw.toml"
+hash = "5bb68495c572b576172ca0d0691380a992fc6c5d9a7f7bb9809552cf664b4f43"
+metafile = true
+
+[[files]]
+file = "mods/cmdcam.pw.toml"
+hash = "d9d8002e011d63ff01d553d87d114f76b29fb3be4d6d4326f76646de8738851a"
+metafile = true
+
+[[files]]
+file = "mods/controlling-forge-1-20-1-12-0-2.pw.toml"
+hash = "20856edcae88f178e21e8bd8811a436b8a562417e2dd275f8abebedb787b824f"
+metafile = true
+
+[[files]]
+file = "mods/corgilib-forge-1-20-1-4-0-3-6.pw.toml"
+hash = "489820f9206f8c5fc4abcac4fceab183547a945e945c768e76f6aa4f58284ab7"
+metafile = true
+
+[[files]]
+file = "mods/cosmeticarmorreworked-1-20-1-v1a.pw.toml"
+hash = "dc5c9d0bcddb2b7dc1ee4e24da16c31fc8d948bd688701e08e0c11baa89afb4f"
+metafile = true
+
+[[files]]
+file = "mods/creativecore-forge-v2-12-40-mc1-20-1.pw.toml"
+hash = "8ef8b247cfc845cd66c780d6c4f2b468aea2d28d06c55cd2d66f034c25086d72"
+metafile = true
+
+[[files]]
+file = "mods/crittersandcompanions-forge-1-20-1-2-7-1.pw.toml"
+hash = "bdfdb82dc621c1cc417c5f17c99cc79685f7c4043238a2830d2e58abe9f18454"
+metafile = true
+
+[[files]]
+file = "mods/curios-forge-5-14-1-1-20-1.pw.toml"
+hash = "529911dc435771919a1048164fa03414e6f1b4b454d0741139cd12da84e2affe"
+metafile = true
+
+[[files]]
+file = "mods/data-anchor-forge-1-20-1-1-0-0-24.pw.toml"
+hash = "8f2c319ba7515f288a593106e8b7fe31be6b9e39b347f4dd093a0478cbb99f87"
+metafile = true
+
+[[files]]
+file = "mods/dawnoftimebuilder-forge-1-20-1-1-5-54.pw.toml"
+hash = "97f2d9e3ba19499a5df1c491d19e9c833ba55f8a387f0ded9928810d4ffd9a80"
+metafile = true
+
+[[files]]
+file = "mods/diegesis-forge-1-20-1-1-0-0-beta-10.pw.toml"
+hash = "8c7be91a9f66b413f0fcd547d2b2a06e4b2b2007478fb034b6f16206ec731607"
+metafile = true
+
+[[files]]
+file = "mods/dungeon-now-loading-forge-1-20-1-2-2.pw.toml"
+hash = "4c5328497ad3aa9e8b5e472e0f2e87358b9d410070e2190e552e3a212141b60a"
+metafile = true
+
+[[files]]
+file = "mods/dungeonsarise-1-20-x-2-1-58-release.pw.toml"
+hash = "b3134bad5267efba1db8461872ff4283ed8192fa35c6701411d371e2ea483907"
+metafile = true
+
+[[files]]
+file = "mods/dungeonsarisesevenseas-1-19-2-1-0-2-forge.pw.toml"
+hash = "64e7d9e3180f4e41eab97b46cdf13e9e32f167dbb42272f177fa3b654a474c41"
+metafile = true
+
+[[files]]
+file = "mods/easy-npc-bundle-forge-1-20-1-7-14-0.pw.toml"
+hash = "4a8a3cf6d0fa27b8802e27adb590bcf68ba04eaefc78f860d71184c3f42829f8"
+metafile = true
+
+[[files]]
+file = "mods/easy-npc-config-ui-forge-1-20-1-7-14-0.pw.toml"
+hash = "d7975e4bafa82134ae9d86181aa9a16fd081b4e183dd46d2f121fb448dc23801"
+metafile = true
+
+[[files]]
+file = "mods/easy-npc-forge-1-20-1-7-14-0.pw.toml"
+hash = "8c4a50529f740b3e32c5614c84a9744caa6bd4ae22f400607430f7f0d5f0fbae"
+metafile = true
+
+[[files]]
+file = "mods/easyanvils-v8-0-2-1-20-1-forge.pw.toml"
+hash = "01b069b5f8812af1597d3fcb66993dcd438d5c53a74435fc2c9b5a2f37a7b2a7"
+metafile = true
+
+[[files]]
+file = "mods/easymagic-v8-0-1-1-20-1-forge.pw.toml"
+hash = "df5fdf193d5909765cf5dd7efee5ffba0326b2dbbed43196352bdbccda663720"
+metafile = true
+
+[[files]]
+file = "mods/embeddium-0-3-31-mc1-20-1.pw.toml"
+hash = "3c3237bedfdba1afb5576a43eb24f0fffce2dde2ad817ab05481f99444c94312"
+metafile = true
+
+[[files]]
+file = "mods/emotecraft-for-mc1-20-1-2-2-7-b-build-50-forge.pw.toml"
+hash = "8c9903489288f270af63844cccaad48b5b2ab5b9f0c04a3bf6a9423bd32761f9"
+metafile = true
+
+[[files]]
+file = "mods/enchantmentdescriptions-forge-1-20-1-17-1-21.pw.toml"
+hash = "0a29a9a5f6a411d15ce4afcd8261033f844433c486ab26bcb42300cc0b9bc784"
+metafile = true
+
+[[files]]
+file = "mods/enhanced-celestials-2-core-forge-1-20-1-1-0-3-4.pw.toml"
+hash = "0bb7e424944c2043fadfc871e49530f275aef4c7771e610a2af11114c40286f1"
+metafile = true
+
+[[files]]
+file = "mods/enhanced-celestials-2-default-lunar-events-forge-1-20-1-1-0-0-7.pw.toml"
+hash = "0719da98dd2a9e68023e32d4c1e2d153db70f307b735b42458590428dcb60213"
+metafile = true
+
+[[files]]
+file = "mods/entityculling-forge-1-11-3-mc1-20-1.pw.toml"
+hash = "a023a05cdc20947a914f5856e4673b8a0f74383813392189e613a051d8cd53a5"
+metafile = true
+
+[[files]]
+file = "mods/epic-fight-20-15-2-mc1-20-1-forge.pw.toml"
+hash = "ed8b494883688b2b6e1e69d4aecb5d1005a57043f6e5d093c60b8dd5cbb598d8"
+metafile = true
+
+[[files]]
+file = "mods/fantasyfurniture-1-20-1-9-0-0.pw.toml"
+hash = "d77cae82e18dbd2d56d3b13e38b2938593f4aaee1133c6ccc5cb35a3c278eeeb"
+metafile = true
+
+[[files]]
+file = "mods/farmersdelight-1-20-1-1-3-4.pw.toml"
+hash = "105daaa72726aec915a5f647233e7e7659accb5fded8c8dec0c8f182a3040490"
+metafile = true
+
+[[files]]
+file = "mods/faunaengine-1-3-1-20-1-forge.pw.toml"
+hash = "bad067fafe3b49474d798128894fadd8cbe68fd9dc6523832a7b090f106b89ee"
+metafile = true
+
+[[files]]
+file = "mods/ferritecore-6-0-1-forge.pw.toml"
+hash = "7134d2c3eb8713e1497a591fb0d9059afa3b91c1a42752c04eebfed6d1669f4a"
+metafile = true
+
+[[files]]
+file = "mods/fishermans-haven-3-0507-forge-1-20-1.pw.toml"
+hash = "cab5f1af9f76b58e32cbb44475eea357b5d63582920df53b4b640d31db918d1d"
+metafile = true
+
+[[files]]
+file = "mods/fossil-forge-1-20-1-9-3-4-0.pw.toml"
+hash = "41db22c28b754842c1387c8166d0d24d99aa014aa0c73ab16140dc23c54edecd"
+metafile = true
+
+[[files]]
+file = "mods/fragmentum-5-3-0-1-20-1-forge.pw.toml"
+hash = "302ffa62887640328250f03698c76bbc5830220a26caeaf7af6ef0e1285ede04"
+metafile = true
+
+[[files]]
+file = "mods/fusion-1-3-16-forge-mc1-20-1.pw.toml"
+hash = "86e69001c948d4f99207384e535a0387c2fc927f0e1620262b934a5b9e8f9407"
+metafile = true
+
+[[files]]
+file = "mods/fzzy-config-0-7-7-1-20-1-forge.pw.toml"
+hash = "dbe051634e2b0609ba9a69bd01143fe96f8e3bb6cc5397807ba2d3d52494ff96"
+metafile = true
+
+[[files]]
+file = "mods/gardentrails-forge-1-20-1-0-1-12.pw.toml"
+hash = "ca5610fc2d23c04fb0567f53e894ea71eb1092194768e02027051107048c1a1a"
+metafile = true
+
+[[files]]
+file = "mods/geckolib-forge-1-20-1-4-8-4.pw.toml"
+hash = "96b04fb55601928a06c54dfa3a168df52226bec4182694da25cfa0f6984d8b26"
+metafile = true
+
+[[files]]
+file = "mods/glitchcore-forge-1-20-1-0-0-1-1.pw.toml"
+hash = "f10d733557c70172b0a182b6ac2651abe1767068218d96248f7c76929be41fcb"
+metafile = true
+
+[[files]]
+file = "mods/gravestone-forge-1-20-1-1-0-35.pw.toml"
+hash = "80e9b556e03eea72b8be596e50e483b8a44f2765dda1d5b4882c7695ec28c751"
+metafile = true
+
+[[files]]
+file = "mods/guardvillagers-1-20-1-1-6-19.pw.toml"
+hash = "32a1f27c55a104caf130088558506ee046c47e203183b4324f62fe4740790527"
+metafile = true
+
+[[files]]
+file = "mods/handcrafted-forge-1-20-1-3-0-6.pw.toml"
+hash = "e7285c309640d301a37258c3bd6ab75c2dcc4c3c446cfea70f785b80a8f6f818"
+metafile = true
+
+[[files]]
+file = "mods/handson-delight-forge-1-20-1-1-5-0.pw.toml"
+hash = "d35106fdde23528be7b760a7f9d65faea654da0d643ff1a784ab05002da84230"
+metafile = true
+
+[[files]]
+file = "mods/ifoderi-rpg.pw.toml"
+hash = "bf28bd862872329cb113027a17472c66e6a5dd54f95cfa249fa02969816abe71"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast-forge-1-5-5-1-20-4.pw.toml"
+hash = "bbbe40ae39110af67d5c2344bc0b086b9507fc0c9b092df22704b374d5b819d4"
+metafile = true
+
+[[files]]
+file = "mods/immersive-aircraft-1-5-0-1-20-1-forge.pw.toml"
+hash = "73a06de6ee8c9565d064218372dea8a53a58cad2e3efb70488a6d0f5b3693e73"
+metafile = true
+
+[[files]]
+file = "mods/immersive-cooking-v2-0-1.pw.toml"
+hash = "0a1f41cca986f104ceb20c2295266461d394d08fdd4bde33ceaa6845014ac378"
+metafile = true
+
+[[files]]
+file = "mods/immersive-paintings-0-6-13-1-20-1-forge.pw.toml"
+hash = "88eb0b05d021efa8e8e35c4ac5f787cf8e88d1b6368e58e8f32c68a020a8efd8"
+metafile = true
+
+[[files]]
+file = "mods/immersive-weathering-1-20-1-2-0-5-forge.pw.toml"
+hash = "4d51862b573c77010a4854c2066ee665416bdd316ac3b476143c86044ec1e701"
+metafile = true
+
+[[files]]
+file = "mods/immersivelanterns-forge-1-0-6-1-20-1.pw.toml"
+hash = "b570eea2a30359bf4cfbb5e1e8e4de357f4ff4f8707b8b1cd9f610fc4976f8df"
+metafile = true
+
+[[files]]
+file = "mods/incendium-1-20-x-v5-3-5.pw.toml"
+hash = "3edf72dd8a37f32c12fa54b24806345d676079471372cb7a4ef0c395935136bf"
+metafile = true
+
+[[files]]
+file = "mods/inventoryprofilesnext-forge-1-20-1-10-20.pw.toml"
+hash = "7b4fc11e143561af9fbb4894db977838b6efc072747067c2bbfbe523a5ea6334"
+metafile = true
+
+[[files]]
+file = "mods/irons-lib-1-20-1-2-2-0.pw.toml"
+hash = "7c136324105e0329f08c799fa474c53aaa50e39ec31094ba63768eee45aab7d6"
+metafile = true
+
+[[files]]
+file = "mods/irons-spellbooks-1-20-1-3-16-3.pw.toml"
+hash = "cb5d2e11851b19a845dda4a1386c28878a0909032950b97adf5bcff0f7ead696"
+metafile = true
+
+[[files]]
+file = "mods/jade-1-20-1-forge-11-13-3.pw.toml"
+hash = "5e2d83e62128011fd8221b3cc9995fdc1d363c4f2e1c44ec95e36e6fba0b523c"
+metafile = true
+
+[[files]]
+file = "mods/jei-1-20-1-forge-15-62-0-219.pw.toml"
+hash = "61d38e51fca251bf4a58d920eec05fbe1a773e58cef6dd74cc563cf0538b6f24"
+metafile = true
+
+[[files]]
+file = "mods/kotlinforforge-4-12-0-all.pw.toml"
+hash = "e42820b19251d1eca3d2c4fdea8ec9669dfc0c985bda0417eeceb16efeeaf8b1"
+metafile = true
+
+[[files]]
+file = "mods/l-enders-cataclysm-3-31.pw.toml"
+hash = "c4b9c30bf2de5f42338fb6381f379e5cf500733d57387672ca6f0cc326bc3c8d"
+metafile = true
+
+[[files]]
+file = "mods/letsdo-furniture-forge-1-0-4.pw.toml"
+hash = "de5d22ff1f427ec34cb183f7328f251b6ac487acd966109bf1f707b0ef149cba"
+metafile = true
+
+[[files]]
+file = "mods/lexiconfig-forge-1-4-21-epic.pw.toml"
+hash = "b299269340b0fc604324cda18630f841a6b54b2e406771cbc46edf1a3d00a6b3"
+metafile = true
+
+[[files]]
+file = "mods/libipn-forge-1-20-4-0-2.pw.toml"
+hash = "85368c86eeae4e86a96391a4b63fbf6ccdf9c35e46ddb0e3927801fc1ee621c6"
+metafile = true
+
+[[files]]
+file = "mods/lionfishapi-3-0.pw.toml"
+hash = "1feb55e08057e5f639a4f5a58c5e61786bac89f8e6465ac4a6033223c352fda4"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched-forge-1-20-1-1-4-12.pw.toml"
+hash = "fba040b8652bf32bd68b37adfb3357a466c36134bb927ecea712fbd1706ac538"
+metafile = true
+
+[[files]]
+file = "mods/mcef-forge-2-1-4-1-20-1.pw.toml"
+hash = "0ebfcf0bdc2e6a78cec5562298f929ce83e02ace39361f72e46be0bbd884660f"
+metafile = true
+
+[[files]]
+file = "mods/memoryleakfix-forge-1-17-1-1-5.pw.toml"
+hash = "2ff0fa0eea02d535df6211918dbd48b4a6f789a79aefcce2ad0e7126380750eb"
+metafile = true
+
+[[files]]
+file = "mods/mezz-config-1-20-1-forge-0-6-8.pw.toml"
+hash = "423475bfc55a1f633a16843c67ece142cf0193341fec6a7cf067833c770361dd"
+metafile = true
+
+[[files]]
+file = "mods/minevegas-casino-neoforge-1-20-1-1-0-1.pw.toml"
+hash = "837d461e2a4821dcc5e9b33abeee7216e533daae6466a7f4809feb19ad7a2f9b"
+metafile = true
+
+[[files]]
+file = "mods/modder-name-lib-1-20-1-forge-2026-08-31.pw.toml"
+hash = "1feafe51594a944f1b150cd9a0b4614e5d63d3f566a484edccb5ba80ca0746d5"
+metafile = true
+
+[[files]]
+file = "mods/modernfix-forge-5-27-88-mc1-20-1.pw.toml"
+hash = "54860bc9c4926d39090be9a6b94cf59d769643c6c8e8e358ef65c72e33084857"
+metafile = true
+
+[[files]]
+file = "mods/moonlight-1-20-2-16-36-forge.pw.toml"
+hash = "2c558045958bd9d5314adbfdd7d8c9286259548091335709e0d5151cd2260bf7"
+metafile = true
+
+[[files]]
+file = "mods/morehitboxes-forge-1-20-1-1-9-2.pw.toml"
+hash = "4069f318dfa011c436d65d9e0a1ee826db1c31daa143c8973a611f347def7405"
+metafile = true
+
+[[files]]
+file = "mods/moreprotectables-1-20-1-1-2-3-10.pw.toml"
+hash = "db51bd7bd022ca9e6e7e1d2da179736adc6cb2a32b8e5b3852251a1cb587565e"
+metafile = true
+
+[[files]]
+file = "mods/mousetweaks-forge-mc1-20-1-2-25-1.pw.toml"
+hash = "111446f057a9f1e53e1f59a105a275726c55881d464112016c3fea1535a5221f"
+metafile = true
+
+[[files]]
+file = "mods/movingelevators-1-4-12-forge-mc1-20-1.pw.toml"
+hash = "40afe1105f1d4a479aa0d3ae21b1ff0f8b5627c672cabb7ccf426c5c288cf540"
+metafile = true
+
+[[files]]
+file = "mods/mutantmonsters-v8-0-8-1-20-1-forge.pw.toml"
+hash = "0e561442539a2d75fad3d5ba2f3fdf14c8fdf408508bc886ef9bfdddd37fb377"
+metafile = true
+
+[[files]]
+file = "mods/nirvana-forge-1-2-5.pw.toml"
+hash = "a767e939ea5a2b51cf7ce4b423e7d248ecb2420aea5be256c01902ccf3293352"
+metafile = true
+
+[[files]]
+file = "mods/noisium-forge-2-3-0-mc1-20-1-20-1.pw.toml"
+hash = "fdfd7108d2a08e37c8792251a499818af56a116e37de821fc986ed8673142f24"
+metafile = true
+
+[[files]]
+file = "mods/notenoughanimations-forge-1-12-7-mc1-20-1.pw.toml"
+hash = "8896d75486ea59fe66647370cdc15c8fe7daf58a25fee5af1dedd156b4c1747f"
+metafile = true
+
+[[files]]
+file = "mods/oculus-mc1-20-1-1-8-0.pw.toml"
+hash = "d662f8b5eebe91479427b869fa0ac3f99b2d660d755d9dc48d8a573ac392e309"
+metafile = true
+
+[[files]]
+file = "mods/player-animation-lib-forge-1-0-2-rc1-1-20.pw.toml"
+hash = "0a8f9a84ed26802b41c2f679ae96bc04ac02f75c3cad3d579a223734218f4cb2"
+metafile = true
+
+[[files]]
+file = "mods/polymorph-forge-0-49-11-1-20-1.pw.toml"
+hash = "f97c2159a4058684e20425e0dbccf7edf424dd76275c429ccc52049f242e0795"
+metafile = true
+
+[[files]]
+file = "mods/puzzleslib-v8-1-36-1-20-1-forge.pw.toml"
+hash = "051e9dda9b266d7a26dbeec63a8c7ac4471f44dc00be6bad0d8408684377e858"
+metafile = true
+
+[[files]]
+file = "mods/quark-4-0-462.pw.toml"
+hash = "b42528caa1295b07379ee820e8c2b816a810090b39a427995d7cc291f9856e7d"
+metafile = true
+
+[[files]]
+file = "mods/radium-mc1-20-1-0-12-4-git-26c9d8e.pw.toml"
+hash = "218c536f26bee9d24541e27850d3e0abf4e434faaf9943b6db2f5ae939740f06"
+metafile = true
+
+[[files]]
+file = "mods/rebind-narrator-1-20-1-forge-2026-08-31.pw.toml"
+hash = "68417881e92fd2f173161e2abc853a0bd93700d0c02e12390517b2d58ab3e790"
+metafile = true
+
+[[files]]
+file = "mods/reddens-stone-lanterns-1-0-3-forge1-20-1.pw.toml"
+hash = "836b4c51e34ea04648175ec25bc0ff144f1b3068971807e05cda90b2514034d6"
+metafile = true
+
+[[files]]
+file = "mods/resourcefulconfig-forge-1-20-1-2-1-3.pw.toml"
+hash = "4e1c838ad0cd0af0041044bd8364578060c6c7031e9eea09b9c0ef9bc747f0eb"
+metafile = true
+
+[[files]]
+file = "mods/resourcefullib-forge-1-20-1-2-1-29.pw.toml"
+hash = "0c2d8589b0fdb5c9d54c23ee9b95e5187cd08a8448ba17310bf6d4d452a70801"
+metafile = true
+
+[[files]]
+file = "mods/searchables-forge-1-20-1-1-0-3.pw.toml"
+hash = "54e6b163029bdd12c3f1369123dd8c6ba8d764b04d21fe317bb7744614fd810c"
+metafile = true
+
+[[files]]
+file = "mods/sereneseasons-forge-1-20-1-9-1-0-3.pw.toml"
+hash = "5e089f752ee0e323889530948d25079e514a85d9e242aebfc82a6f11a0465202"
+metafile = true
+
+[[files]]
+file = "mods/shouldersurfing-forge-1-20-1-5-2-0.pw.toml"
+hash = "c458eb0bdb2aa73a0b03c1ae796b2588955adc190468f5a9ac5db8f349ffd402"
+metafile = true
+
+[[files]]
+file = "mods/simplemegaphone-forge-1-0-0-1-20-1.pw.toml"
+hash = "b526829f9924ad43ef9bd4fdf999f755375f1d06bdc9f52af651e80767d5a4a2"
+metafile = true
+
+[[files]]
+file = "mods/simpleradio-forge-1-20-1-4-5-7-9.pw.toml"
+hash = "ac9acf13b384c5283460bc9eef599dccd1b1fc2752a42aece12de97fa5800418"
+metafile = true
+
+[[files]]
+file = "mods/simplytooltips-forge-0-1-5-1-20-1.pw.toml"
+hash = "0c46d7c4b472c95df5d6ae588af6bc20b4e94eaa81875a8d4570a5aa900ea515"
+metafile = true
+
+[[files]]
+file = "mods/sodiumdynamiclights-forge-1-0-10-1-20-1.pw.toml"
+hash = "f75eae0c36a93717753bce646829da16b018e0db629f00dfc64b06539d886b5c"
+metafile = true
+
+[[files]]
+file = "mods/sodiumextras-forge-1-0-7-1-20-1.pw.toml"
+hash = "8916d4cee88a76db370fe23ce03f54f97c3f0f59493e65f0ac8962f56f623156"
+metafile = true
+
+[[files]]
+file = "mods/sodiumoptionsapi-forge-1-0-10-1-20-1.pw.toml"
+hash = "8f6a4aabcb3cf86b06fa2bec2e2c4a739d6cdd14708e8dc84180ed683789cfcd"
+metafile = true
+
+[[files]]
+file = "mods/sophisticatedbackpacks-1-20-1-3-26-9-2194.pw.toml"
+hash = "1450669b3ef0f494caaa5578df4b56eeb8920de75f76a7574185aa49f41f6c99"
+metafile = true
+
+[[files]]
+file = "mods/sophisticatedcore-1-20-1-1-5-10-2402.pw.toml"
+hash = "135cab90f1f7736cc9d20c8f6e89cfcca31a3ffc0b2890bd1d6959c1cf07a06a"
+metafile = true
+
+[[files]]
+file = "mods/sophisticatedstorage-1-20-1-1-5-6-2183.pw.toml"
+hash = "101aeffe147142ffb33e8f9c051d8a9531da2306ee7f90c1ac113be804e2da9b"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered-forge-1-20-1-1-5-1.pw.toml"
+hash = "95e20a5d00940ba7d5d78ab45ec42b26b58bd8313bcfb967f6304429acf81ede"
+metafile = true
+
+[[files]]
+file = "mods/spark-1-10-53-forge.pw.toml"
+hash = "cdac7503e1946ab15f9e9635b158e09f538e9ea7999ca9138354eb25f52a19e1"
+metafile = true
+
+[[files]]
+file = "mods/stellarity-v2-0e.pw.toml"
+hash = "c4327a0e951c05ece68c395cd283b0e50333963bce93a5a5b51f6c1cf1f933e3"
+metafile = true
+
+[[files]]
+file = "mods/structory-1-20-x-v1-3-5.pw.toml"
+hash = "7a8d71088f13099414efbdc55bb0d53aa93299e8995ebd074a17e4c8b1ab0301"
+metafile = true
+
+[[files]]
+file = "mods/structure-layout-optimizer-forge-1-0-12.pw.toml"
+hash = "bd56a002b852b0abc7417da2fdca7e672a1a140682b80e2dcc80c461a4b7736d"
+metafile = true
+
+[[files]]
+file = "mods/subtleeffects-forge-1-20-1-1-15-1-hotfix-1.pw.toml"
+hash = "6a6d1a23a7dda62d566081a94cc3963283e6e5b57e3a2bcab3097e2ddb9861be"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642configlib-1-1-8-forge-mc1-20.pw.toml"
+hash = "6f828940c901ffa1a2a28fceac647a1afd988dc2c21b6f39b77b596a14551b2a"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642corelib-1-1-25a-forge-mc1-20-1.pw.toml"
+hash = "e296e99d6b1c82b2f699d8fa2a96cd1f26b21f0a435902bc2b063e5aab855b08"
+metafile = true
+
+[[files]]
+file = "mods/supplementaries-1-20-3-1-44-forge.pw.toml"
+hash = "9aec738dacf20e68368091f2c4210691f4036eb4d9f1677989b8a13164f25b1c"
+metafile = true
+
+[[files]]
+file = "mods/tectonic-3-0-17-forge-1-20-1.pw.toml"
+hash = "bbf98259d0e400ed9c30d6025ad8a6e13e9e1c00e4e3329b72e87f2a32823cb6"
+metafile = true
+
+[[files]]
+file = "mods/terrablender-forge-1-20-1-3-0-1-11.pw.toml"
+hash = "040436b3e3ad8972887a5ed2a9578bcefb6158dceb9a5e9d945c21f93c7da37a"
+metafile = true
+
+[[files]]
+file = "mods/terralith-1-20-x-v2-5-4.pw.toml"
+hash = "7491f63a36bb66c90ab27f9368d9f95aba588c888c386b41828cd3ff27038c6b"
+metafile = true
+
+[[files]]
+file = "mods/the-deep-void-1-99-5-forge-1-20-1.pw.toml"
+hash = "a79846b3962192462eb146969704f7225be664c3cfe22ff55680c0b6387914ae"
+metafile = true
+
+[[files]]
+file = "mods/toms-storage-1-20-1-7-1.pw.toml"
+hash = "44c2c9109b6aa8a708e851fbc30ff0482953c2a190f484018c39cc9ad2182bd5"
+metafile = true
+
+[[files]]
+file = "mods/trashslot-forge-1-20-1-15-1-5.pw.toml"
+hash = "024107e27e4cd6aaf931ce4181a2cc3ab0a689b310fc7667be80cd43e63812f4"
+metafile = true
+
+[[files]]
+file = "mods/trueuuid-1-3-0-forge-1-20-1.pw.toml"
+hash = "ba6bdd5a51a45f9badfde60943510c22168e4fce65f42dc1cda8297ff58efb05"
+metafile = true
+
+[[files]]
+file = "mods/txnilib-forge-1-0-24-1-20-1.pw.toml"
+hash = "d7f4cc16c08df684a4720ae9a9f859048ac3a5a5385b3dfe18f8157938a1fa6a"
+metafile = true
+
+[[files]]
+file = "mods/voicechat-forge-1-20-1-2-6-24.pw.toml"
+hash = "0403c6d857e8cc8f3f9da378bdb41892aa42186d3842fb7ed1b284471ccfe969"
+metafile = true
+
+[[files]]
+file = "mods/watermedia-2-1-37.pw.toml"
+hash = "e76d318112eb5a106f79f2a0911ca5cb1104617ddfb42f31119768510584943f"
+metafile = true
+
+[[files]]
+file = "mods/waystones-forge-1-20-1-14-1-21.pw.toml"
+hash = "7f2bba0fad0e875ff6380b8533b129cf984c9525d4b3645eec583406de5df64f"
+metafile = true
+
+[[files]]
+file = "mods/weaponsofmiracles-2-0-171-mc1-20-1-forge.pw.toml"
+hash = "8ec8de22bb1669593f1d231cc6562443d3f371847534931c9b5b6120bcfcaed3"
+metafile = true
+
+[[files]]
+file = "mods/xaerominimap-forge-1-20-1-26-6-0.pw.toml"
+hash = "9e0f77a576a24aed885379262abda4c297afafc7977a1a660519af021b401aca"
+metafile = true
+
+[[files]]
+file = "mods/xaeroworldmap-forge-1-20-1-1-47-0.pw.toml"
+hash = "e51692441ab00d6cf9f7d2fb8796f8361d44ba3e7469ae150eed48ce983e3c19"
+metafile = true
+
+[[files]]
+file = "mods/yet-another-config-lib-v3-3-6-6-1-20-1-forge.pw.toml"
+hash = "5df19bdb679b9de4d22b7f310587641cb0be77e846552d0108e9ed5de340893e"
+metafile = true
+
+[[files]]
+file = "mods/yungsapi-1-20-forge-4-0-6.pw.toml"
+hash = "3230be4df727280b69cad35c1e62a22c23b35ae20aed3646c47ebaa910836031"
+metafile = true
+
+[[files]]
+file = "mods/yungsbetterdungeons-1-20-forge-4-0-4.pw.toml"
+hash = "d5b370b66379fae0115d11254853004ae7960af0201d019b56d65ac8c980c545"
+metafile = true
+
+[[files]]
+file = "mods/yungsbettermineshafts-1-20-forge-4-0-4.pw.toml"
+hash = "568577dd3ac174d79efc1b46bd5b4aadc2c687ee2a64dd50ec6d149a3909d6ea"
+metafile = true
+
+[[files]]
+file = "mods/yungsbetterstrongholds-1-20-forge-4-0-3.pw.toml"
+hash = "6d0925bc6b103a30eadf7ebf7cfc261cef693975ec8eaf054e7793b5c8472192"
+metafile = true
+
+[[files]]
+file = "mods/zeta-1-0-31.pw.toml"
+hash = "c8a8ac8b959cc19fc075c6a28c2348a8ca3cfbfbea2a98f45fc8ec4c4a40bab0"
+metafile = true
+
+[[files]]
+file = "mods/zoomforforge-1-0-0-forge-1-20-1.pw.toml"
+hash = "174f2581346b47a8db79dc8d1fd9501c949e0f3d0a747e7c89959463152bff74"
+metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "a47181381489f0c002758f2dd41d7bd2544bd934793d9ec8a6f6e48cf7d59578"
+preserve = true
+
+[[files]]
+file = "resourcepacks/alacrity-lite.pw.toml"
+hash = "fe3c51b65f7433cc87bc24161256d8664a9447be7b68cd7c9b589b8ef58d3e72"
+metafile = true
+
+[[files]]
+file = "servers.dat"
+hash = "48a6e5b34fc229a89d320b658c9793f41667edfcccdf68787a5ee474709bdfe7"
+preserve = true
+
+[[files]]
+file = "shaderpacks/photon-v1-4.pw.toml"
+hash = "1a021a6b320878bcf2d57e87ebc219bfa8fbe518b0c826d0499db4c650d7f883"
+metafile = true
+
+[[files]]
+file = "shaderpacks/solas-shader-v3-9.pw.toml"
+hash = "1f525dc9784104cea52800e84ea84897d1a3b95a3b2446472fe78169ca6e147f"
+metafile = true
