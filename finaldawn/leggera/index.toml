@@ -703,6 +703,10 @@ hash = "8ec8de22bb1669593f1d231cc6562443d3f371847534931c9b5b6120bcfcaed3"
 metafile = true
 
 [[files]]
+file = "mods/weatherglass-0.6.2-1.20.1-forge.jar"
+hash = "2c58e2b6386d93ffd93b8086a9ddc2e8a81c89c49cdefcd9fd4dd17cd75de615"
+
+[[files]]
 file = "mods/xaerominimap-forge-1-20-1-26-6-0.pw.toml"
 hash = "9e0f77a576a24aed885379262abda4c297afafc7977a1a660519af021b401aca"
 metafile = true
