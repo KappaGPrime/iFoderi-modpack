@@ -1,12 +1,12 @@
 name = "iFoderi Trailer"
 author = "KappaG_Prime"
-version = "3.0.7-trailer"
+version = "3.0.8-trailer"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "217615be27d29e8a0157b10af6b6c852cce0e6b06969105f3d11b69fc890f762"
+hash = "df11d898a34e6c4501e9bd662515ea969b830698104606fde22bddeb45584c85"
 
 [versions]
 minecraft = "1.20.1"
