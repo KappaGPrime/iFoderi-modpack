@@ -2,7 +2,7 @@
  "nome": "iFoderi Final Dawn",
  "minecraft": "1.20.1",
  "forge": "47.4.29",
- "versione": "3.2.1",
+ "versione": "3.2.5",
  "file": [
   {
    "cartella": "mods",
@@ -622,11 +622,11 @@
   },
   {
    "cartella": "mods",
-   "file": "iFoderi-RPG-3.2.1.jar",
+   "file": "iFoderi-RPG-3.2.5.jar",
    "id": "ifoderi-rpg",
    "nome": "iFoderi RPG",
-   "url": "https://github.com/KappaGPrime/iFoderi-modpack/releases/download/ifoderi-3.2.1/iFoderi-RPG-3.2.1.jar",
-   "sha512": "c7a9a5beb0a6b3b1ed80b6aabbe78d43ef0e11c4ab2fc4ad49e2540ce72c82ca0f51bd6188b9b0a717460752b0db20b364758a05e0278374053c72b8bc6be796",
+   "url": "https://github.com/KappaGPrime/iFoderi-modpack/releases/download/ifoderi-3.2.5/iFoderi-RPG-3.2.5.jar",
+   "sha512": "eeca0d3a2a409dddb426bdbbe73a4972ee1bdb37acda81a17aed8ee331516d9f8443e07131fee18903485f2cc5a9aeec590914871973d78e1223d16dc1f811de",
    "side": "both",
    "varianti": [
     "leggera",
