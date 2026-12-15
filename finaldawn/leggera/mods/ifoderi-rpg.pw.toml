@@ -1,8 +1,8 @@
 name = "iFoderi RPG"
-filename = "iFoderi-RPG-3.2.7.jar"
+filename = "iFoderi-RPG-3.2.8.jar"
 side = "both"
 
 [download]
-url = "https://github.com/KappaGPrime/iFoderi-modpack/releases/download/ifoderi-3.2.7/iFoderi-RPG-3.2.7.jar"
+url = "https://github.com/KappaGPrime/iFoderi-modpack/releases/download/ifoderi-3.2.8/iFoderi-RPG-3.2.8.jar"
 hash-format = "sha512"
-hash = "d10543ebd55f1c3e094473848a0ac12d2cbf62e53da0c929ad2603fd1b3e669a639726d8dd659407ede015d2901e0b94dd7fc97a199c3561ec7f92695cc62acb"
+hash = "7a6d7eb918361abe647fcb9dd3a3f4cd1fcc082b9737f414ec88ad4fb8c72236c3a430392b488c87565423fdb63f9832363a1fcc18c07c3863a6c5b7c1586891"
