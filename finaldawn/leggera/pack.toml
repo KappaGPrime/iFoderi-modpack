@@ -1,12 +1,12 @@
 name = "iFoderi Final Dawn (Leggera)"
 author = "KappaG_Prime"
-version = "3.3.2"
+version = "3.3.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "e19448d096d3aa7eb471f5080534e34cdddcc1f29ec7f1af3cc70713d48e3223"
+hash = "9189f615ae5f8db0a40b58b8c9124ed513aee73f20d41c7a0a60360dcc703804"
 
 [versions]
 minecraft = "1.20.1"
