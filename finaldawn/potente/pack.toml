@@ -1,12 +1,12 @@
 name = "iFoderi Final Dawn (Potente)"
 author = "KappaG_Prime"
-version = "3.4.2"
+version = "3.4.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "d87a553c7fbd0d17b747b5711012e6cee3f461809042b65190fdd51d4599a7d0"
+hash = "08be9de355c585322bd12d433f5b08c60b520ca4dd69bf19aaaff9f155e83625"
 
 [versions]
 minecraft = "1.20.1"
